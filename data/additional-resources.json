@@ -330,7 +330,8 @@
       "Haider",
       "Haydar",
       "Nahjul Balagha"
-    ]
+    ],
+    "curationNote": "Useful as a topic-specific starting point: it gathers multiple formats about Imam Ali in one place. Open individual items to check authorship, editions and references."
   },
   {
     "id": "al-islam-husayn-karbala-collection",
@@ -371,7 +372,8 @@
       "Ashura",
       "Muharram",
       "Sayyid al-Shuhada"
-    ]
+    ],
+    "curationNote": "Useful for exploring several aspects of Imam al-Husayn and Karbala from one topic index. Check each item's author, source references and perspective before relying on it for research."
   },
   {
     "id": "al-islam-husayn-karbala-urdu",
@@ -453,6 +455,7 @@
       "Imam Ridha",
       "Imam Hussain",
       "Karbala"
-    ]
+    ],
+    "curationNote": "A broad entry point for family and beginner discovery across Ahl al-Bayt topics. It links to multiple formats, so suitability and depth should be judged item by item."
   }
 ]

@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""Validate Shia Resource Hub resource data before GitHub Pages deployment."""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_FILES = [
+    "resources.json",
+    "additional-resources.json",
+    "research-resources.json",
+    "urdu-south-asia-resources.json",
+    "expansion-batch-01.json",
+    "expansion-batch-02.json",
+    "expansion-batch-03.json",
+    "expansion-batch-04-iran.json",
+]
+errors: list[str] = []
+resources: list[dict] = []
+seen: set[str] = set()
+
+
+def load_json(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        errors.append(f"{path.relative_to(ROOT)}: invalid JSON ({exc})")
+        return None
+
+
+for filename in DATA_FILES:
+    path = ROOT / "data" / filename
+    records = load_json(path)
+    if not isinstance(records, list):
+        errors.append(f"{path.relative_to(ROOT)}: expected a JSON array")
+        continue
+    for index, record in enumerate(records):
+        where = f"{filename}[{index}]"
+        if not isinstance(record, dict):
+            errors.append(f"{where}: expected an object")
+            continue
+        rid = str(record.get("id") or "").strip()
+        if not rid:
+            errors.append(f"{where}: missing id")
+        elif rid in seen:
+            errors.append(f"{where}: duplicate id {rid!r}")
+        else:
+            seen.add(rid)
+        if not str(record.get("name") or "").strip():
+            errors.append(f"{where}: missing name")
+        url = str(record.get("url") or "").strip()
+        if not re.match(r"^https?://[^\s]+$", url, re.I):
+            errors.append(f"{where}: URL must be an absolute HTTP(S) URL")
+        for key in ("categories", "languages", "audience", "tags"):
+            if key in record and not isinstance(record[key], list):
+                errors.append(f"{where}: {key} must be an array")
+        if "searchTerms" in record and not isinstance(record["searchTerms"], list):
+            errors.append(f"{where}: searchTerms must be an array")
+        if "free" in record and not isinstance(record["free"], bool):
+            errors.append(f"{where}: free must be a boolean")
+        for legacy in ("verified", "official", "sourceLevel"):
+            if legacy in record:
+                errors.append(f"{where}: unsupported legacy field {legacy!r}")
+
+quality_path = ROOT / "data" / "quality.json"
+quality = load_json(quality_path)
+quality_ids: set[str] = set()
+if not isinstance(quality, list):
+    errors.append("data/quality.json: expected a JSON array")
+else:
+    for index, item in enumerate(quality):
+        where = f"quality.json[{index}]"
+        if not isinstance(item, dict):
+            errors.append(f"{where}: expected an object")
+            continue
+        rid = str(item.get("id") or "")
+        if not rid:
+            errors.append(f"{where}: missing id")
+        if rid in quality_ids:
+            errors.append(f"{where}: duplicate id {rid!r}")
+        quality_ids.add(rid)
+        if rid not in seen:
+            errors.append(f"{where}: references unknown resource {rid!r}")
+        if "free" in item and not isinstance(item["free"], bool):
+            errors.append(f"{where}: free must be a boolean")
+        for legacy in ("verified", "official", "sourceLevel"):
+            if legacy in item:
+                errors.append(f"{where}: unsupported legacy field {legacy!r}")
+
+ranking = load_json(ROOT / "data" / "ranking.json")
+if isinstance(ranking, dict):
+    for rid, value in (ranking.get("scores") or {}).items():
+        if rid not in seen:
+            errors.append(f"ranking.json: unknown resource id {rid!r}")
+        if not isinstance(value, (int, float)):
+            errors.append(f"ranking.json: score for {rid!r} must be numeric")
+
+paths = load_json(ROOT / "data" / "learning-paths.json")
+if isinstance(paths, list):
+    for path in paths:
+        if not isinstance(path, dict):
+            errors.append("learning-paths.json: each path must be an object")
+            continue
+        for field in ("steps", "optional_steps"):
+            for rid in path.get(field, []) or []:
+                if rid not in seen:
+                    errors.append(f"learning path {path.get('id')!r}: unknown {field} resource {rid!r}")
+
+if errors:
+    print("Resource data validation failed:")
+    for error in errors:
+        print(f"- {error}")
+    sys.exit(1)
+
+print(
+    f"Resource data valid: {len(seen)} unique resources, "
+    f"{len(quality_ids)} quality overlays, "
+    f"{len(paths) if isinstance(paths, list) else 0} learning paths."
+)

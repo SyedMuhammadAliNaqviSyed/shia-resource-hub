@@ -86,12 +86,14 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
         external = ""
 
     badges = []
-    if resource.get("official"):
-        badges.append('<span class="quality-badge official">Official</span>')
+    if resource.get("official") and resource.get("officialEvidenceUrl") and resource.get("officialCheckedAt"):
+        badges.append('<span class="quality-badge official">Official source</span>')
     if resource.get("free"):
-        badges.append('<span class="quality-badge free">Free</span>')
+        badges.append('<span class="quality-badge free">Listed as free</span>')
 
     fields = []
+    if resource.get("free"):
+        fields.append('<div class="access-note"><strong>Access note:</strong> This listing is marked as free in the directory. Provider terms and availability can change; check the original site.</div>')
     for label, key in (("Author", "author"), ("Publisher", "publisher")):
         if resource.get(key):
             fields.append(f'<div><h3>{label}</h3><p>{esc(resource[key])}</p></div>')

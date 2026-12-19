@@ -18,18 +18,28 @@ Prefer a smaller set of high-value, well-described resources over a large uncura
 
 - Responsive homepage with search and navigation
 - Searchable resource directory with relevance scoring, filters, and load more
-- Shareable URL-based searches and filters
-- Resource detail pages with metadata, Visit, Share, and Copy link
+- Topic-aware search with English, Arabic-script and common Roman Urdu aliases
+- Shareable URL-based searches, resource details and learning paths
+- Static resource detail pages with metadata, Visit, Share and Copy link
 - Featured / recent resources and curated collections
-- Need-based discovery, Parent Support, Ulema Support, Youth, Learning Paths
+- Need-based discovery, Parent Support, Ulema Support, Youth and Learning Paths
 - Kids Videos directory with age and language filters
 - Urdu & South Asia focused resources and starter path
-- Source-status badges (`official`, `free`); unsubstantiated verification claims are not displayed
+- Transparent access labels: **Listed as free** is a directory note, not a guarantee
+- Official-source labels are withheld unless evidence URL and review date are recorded
+- No general “Verified” badge or unsupported religious-authenticity claim
+- Public curation policy and correction/suggestion flow
 - SEO basics: robots.txt, sitemap.xml, Open Graph tags
 - Static hosting on GitHub Pages (plain HTML/CSS/JS)
 
+## Trust and scope
+
+Shia Resource Hub is a discovery directory, not a religious authority or scholarly verification service. Inclusion does not authenticate every narration, settle historical disputes, or endorse every statement on an external site.
+
+Read [How we curate](curation.html) and the [Resource Curation & Trust Standards](docs/RESOURCE-CURATION-STANDARDS.md).
+
 ## Status
 
-**v1.2 public directory** — core discovery flows are in place. Further growth should stay quality-first and feedback-driven.
+**Public directory / ongoing improvement.** Core discovery flows are in place; search coverage, link checks, accessibility and real-user testing remain ongoing work.
 
-See `PROJECT_STATUS.md` for continuation notes.
+See [Phase 5 User Experience Audit](docs/PHASE-5-USER-EXPERIENCE-AUDIT.md) for the current findings and remaining QA.

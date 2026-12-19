@@ -32,7 +32,7 @@
     ['youth',['youth','teen','teenager','jawan','jawaan','نوجوان']],
     ['parents',['parent','parents','walidain','والدین','parenting','tarbiyat','maa baap']]
   ];
-  const stop=new Set(['age','years','year','old','saal','urdu','arabic','arabi','عربی','اردو','persian','farsi','فارسی','english','video','videos','audio','listen','watch','dekhna','ke','ki','ka','ko','liye','kay','k','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19','20','minutes','mins','min']);
+  const stop=new Set(['the','for','to','a','an','of','and','or','with','in','on','at','by','from','about','please','find','me','my','is','are','kya','hai','hain','mein','ma','mujhe','chahiye','karo','kren','karna','par','se','aur','age','years','year','old','saal','urdu','arabic','arabi','عربی','اردو','persian','farsi','فارسی','english','video','videos','audio','listen','watch','dekhna','ke','ki','ka','ko','liye','kay','k','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19','20','minutes','mins','min']);
   const parse=raw=>{
     const original=String(raw||'').trim(),s=normalize(original);
     const out={q:original,age:'',language:'',type:'',time:''};

@@ -86,9 +86,10 @@ The directory now contains **98 unique resource records**.
 ## 5. Learning Paths and sharing
 
 - Updated Learning Path resource links to the generated static `resource/{id}/` detail pages.
-- Added share controls to Learning Path cards.
-- Shared links use a path-specific URL fragment and scroll/focus the relevant path on arrival.
-- Added accessible pressed states for path filters and a live status message for copy feedback.
+- Added share controls to Learning Path and Collection cards.
+- Shared links use path/collection-specific URL fragments and scroll/focus the selected card on arrival.
+- Added accessible pressed states for path filters and live status messages for share feedback.
+- Added a human user-testing guide so the 68/100 AI persona assessment can be followed by actual task-based testing.
 
 ## 6. Validation performed
 
@@ -113,7 +114,7 @@ These are code/data-level checks. They do not replace browser QA, actual device 
 5. Check outbound URLs and access status for all 98 resources.
 6. Add Arabic-first material and more high-quality Urdu lecture/book listings after checking original providers.
 7. Add source-specific evidence records before displaying any Official source label.
-8. Recruit actual human users from the ten personas and observe task completion, not just ask for ratings.
+8. Recruit actual human users using `docs/HUMAN-USER-TESTING-GUIDE.md` and observe task completion, not just ask for ratings.
 9. Review the research experience without making unsupported claims about primary sources or hadith grading.
 
 ## 8. Recommended next phase

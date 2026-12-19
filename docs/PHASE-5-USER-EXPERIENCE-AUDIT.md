@@ -105,7 +105,7 @@ The directory now contains **98 unique resource records**.
 
 These are code/data-level checks. They do not replace browser QA, actual device testing or independent review of outbound resource content.
 
-GitHub Actions run **#339** completed successfully on the current main commit. It passed JavaScript syntax checks for all files in `js/*.js`, the resource-data validator, generation of all 98 static resource pages and the social preview image, artifact upload, and the GitHub Pages deployment step.
+GitHub Actions run **#341** successfully deployed commit `f31836e232ea0a943abf8ebc51b63a9211f5bbbd`, including JavaScript syntax checks, resource-data validation, generation of 98 static resource pages and the social preview image, artifact upload, and deployment. Further improvements were committed after that deployment (Roman Urdu parser refinements, escaping fixes, selected-resource curation notes, and automated search regression tests). The first run of the new regression test caught an expectation mismatch in the test itself; that expected value was corrected. The newest commits must be considered pending deployment until their own workflow run succeeds.
 
 ## 7. Still outstanding
 

@@ -24,7 +24,7 @@ Prefer a smaller set of high-value, well-described resources over a large uncura
 - Need-based discovery, Parent Support, Ulema Support, Youth, Learning Paths
 - Kids Videos directory with age and language filters
 - Urdu & South Asia focused resources and starter path
-- Quality badges (`verified`, `official`, `free`)
+- Source-status badges (`official`, `free`); unsubstantiated verification claims are not displayed
 - SEO basics: robots.txt, sitemap.xml, Open Graph tags
 - Static hosting on GitHub Pages (plain HTML/CSS/JS)
 

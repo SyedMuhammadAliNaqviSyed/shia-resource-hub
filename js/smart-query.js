@@ -1,9 +1,9 @@
 /* Lightweight natural-language query interpreter. Translates obvious user signals into existing filters. Does not make religious judgments. */
 (function(){
   const normalize=s=>String(s||'').normalize('NFKC').toLocaleLowerCase()
-    .replace(/[\\u064B-\\u065F\\u0670\\u0640]/g,'')
+    .replace(/[\u064B-\u065F\u0670\u0640]/g,'')
     .replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[أإآ]/g,'ا');
-  const tokens=s=>normalize(s).split(/[^\\p{L}\\p{N}]+/u).filter(Boolean);
+  const tokens=s=>normalize(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
   const has=(s,terms)=>{
     const source=tokens(s);
     return terms.some(term=>{
@@ -15,11 +15,11 @@
     });
   };
   const agePatterns=[
-    [/\\b(?:age\\s*)?(3|4|5)\\s*(?:years?|saal)\\b/i,'3–5'],
-    [/\\b(?:age\\s*)?(6|7|8)\\s*(?:years?|saal)\\b/i,'6–8'],
-    [/\\b(?:age\\s*)?(9|10|11|12)\\s*(?:years?|saal)\\b/i,'9–12'],
-    [/\\b(?:age\\s*)?(13|14|15|16|17)\\s*(?:years?|saal)\\b/i,'13–17'],
-    [/\\b(?:age\\s*)?(18|19|20)\\s*(?:years?|saal)?\\s*(?:\\+|plus)?\\b/i,'18+']
+    [/\b(?:age\s*)?(3|4|5)\s*(?:years?|saal)\b/i,'3–5'],
+    [/\b(?:age\s*)?(6|7|8)\s*(?:years?|saal)\b/i,'6–8'],
+    [/\b(?:age\s*)?(9|10|11|12)\s*(?:years?|saal)\b/i,'9–12'],
+    [/\b(?:age\s*)?(13|14|15|16|17)\s*(?:years?|saal)\b/i,'13–17'],
+    [/\b(?:age\s*)?(18|19|20)\s*(?:years?|saal)?\s*(?:\+|plus)?\b/i,'18+']
   ];
   const intentTerms=[
     ['quran',['quran','qur’an','قرآن']],
@@ -32,7 +32,7 @@
     ['youth',['youth','teen','teenager','jawan','jawaan','نوجوان']],
     ['parents',['parent','parents','walidain','والدین','parenting','tarbiyat','maa baap']]
   ];
-  const stop=new Set(['age','years','year','old','saal','urdu','arabic','arabi','عربی','اردو','persian','farsi','فارسی','english','video','videos','audio','listen','watch','dekhna','ke','ki','ka','ko','liye','kay','k','5','10','20','minutes','mins','min']);
+  const stop=new Set(['age','years','year','old','saal','urdu','arabic','arabi','عربی','اردو','persian','farsi','فارسی','english','video','videos','audio','listen','watch','dekhna','ke','ki','ka','ko','liye','kay','k','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19','20','minutes','mins','min']);
   const parse=raw=>{
     const original=String(raw||'').trim(),s=normalize(original);
     const out={q:original,age:'',language:'',type:'',time:''};
@@ -43,13 +43,13 @@
     else if(has(s,['english']))out.language='English';
     if(has(s,['video','videos','watch','dekhna','دیکھنا']))out.type='Video';
     else if(has(s,['book','books','kitab','کتاب','reading']))out.type='Book';
-    if(/\\b(?:5\\s*(?:-|to)\\s*10|5\\s*[-–]\\s*10)\\s*(?:min|mins|minutes)?\\b/i.test(s))out.time='5-10';
-    else if(/\\b(?:10\\s*(?:-|to)\\s*20)\\s*(?:min|mins|minutes)?\\b/i.test(s))out.time='10-20';
-    else if(/\\b20\\s*\\+\\s*(?:min|mins|minutes)?\\b/i.test(s))out.time='20-plus';
+    if(/\b(?:5\s*(?:-|to)\s*10|5\s*[-–]\s*10)\s*(?:min|mins|minutes)?\b/i.test(s))out.time='5-10';
+    else if(/\b(?:10\s*(?:-|to)\s*20)\s*(?:min|mins|minutes)?\b/i.test(s))out.time='10-20';
+    else if(/\b20\s*\+\s*(?:min|mins|minutes)?\b/i.test(s))out.time='20-plus';
     const matched=intentTerms.filter(([,terms])=>has(s,terms)).map(([key])=>key);
     const cleaned=tokens(s).filter(t=>!stop.has(t)&&!intentTerms.some(([key,terms])=>key===t||terms.some(term=>tokens(term).length===1&&tokens(term)[0]===t))).join(' ');
     out.q=[...matched,cleaned].filter(Boolean).join(' ').trim();
-    if(!out.q&& !out.language && !out.age && !out.type)out.q=original;
+    if(!out.q&&!out.language&&!out.age&&!out.type)out.q=original;
     return out;
   };
   window.SRHSmartQuery=parse;

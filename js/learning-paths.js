@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded',async()=>{
   const grid=document.getElementById('pathGrid');
   const buttons=[...document.querySelectorAll('[data-filter]')];
-  const esc=s=>String(s??'').replace(/[&<>\\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\\"':'&quot;',"'":'&#039;'}[c]));
+    const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
   const files=['data/resources.json','data/additional-resources.json','data/research-resources.json','data/urdu-south-asia-resources.json','data/expansion-batch-01.json','data/expansion-batch-02.json','data/expansion-batch-03.json','data/expansion-batch-04-iran.json'];
   const shareUrl=id=>{const u=new URL(location.href);u.hash='path-'+id;return u.href};
   const copyText=async value=>{

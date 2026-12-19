@@ -105,17 +105,17 @@ The directory now contains **98 unique resource records**.
 
 These are code/data-level checks. They do not replace browser QA, actual device testing or independent review of outbound resource content.
 
+GitHub Actions run **#339** completed successfully on the current main commit. It passed JavaScript syntax checks for all files in `js/*.js`, the resource-data validator, generation of all 98 static resource pages and the social preview image, artifact upload, and the GitHub Pages deployment step.
+
 ## 7. Still outstanding
 
-1. Run the production build and inspect the generated 98 static detail pages and sitemap.
-2. Verify the latest GitHub Pages deployment and inspect the live pages.
-3. Test real Android/iOS and desktop viewport behavior.
-4. Run keyboard-only and screen-reader checks; measure color contrast.
-5. Check outbound URLs and access status for all 98 resources.
-6. Add Arabic-first material and more high-quality Urdu lecture/book listings after checking original providers.
-7. Add source-specific evidence records before displaying any Official source label.
-8. Recruit actual human users using `docs/HUMAN-USER-TESTING-GUIDE.md` and observe task completion, not just ask for ratings.
-9. Review the research experience without making unsupported claims about primary sources or hadith grading.
+1. Inspect the deployed pages in real Android/iOS and desktop browsers; the deployment action succeeded, but a separate visual browser session was not available for this audit.
+2. Run keyboard-only and screen-reader checks; measure color contrast.
+3. Check outbound URLs and access status for all 98 resources.
+4. Add Arabic-first material and more high-quality Urdu lecture/book listings after checking original providers.
+5. Add source-specific evidence records before displaying any Official source label.
+6. Recruit actual human users using `docs/HUMAN-USER-TESTING-GUIDE.md` and observe task completion, not just ask for ratings.
+7. Review the research experience without making unsupported claims about primary sources or hadith grading.
 
 ## 8. Recommended next phase
 

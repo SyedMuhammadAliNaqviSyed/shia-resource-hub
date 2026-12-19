@@ -17,7 +17,6 @@
     "description": "A specialized academic initiative focused on the study of Shi'a Islam, with conferences, publications, interviews and courses.",
     "url": "https://shiaresearch.ca/",
     "featured": true,
-    "official": true,
     "free": false,
     "tags": [
       "Research",
@@ -47,7 +46,6 @@
     "description": "An online Islamic library providing Shia educational resources in English and Urdu for different age groups.",
     "url": "https://hrec.com.au/",
     "featured": true,
-    "official": true,
     "free": true,
     "tags": [
       "Urdu",
@@ -74,7 +72,6 @@
     "description": "An Urdu-oriented online collection linking to Shia books, articles, Quran resources and related educational websites.",
     "url": "https://www.alibrary.org/booksonline.php",
     "featured": false,
-    "official": false,
     "free": true,
     "tags": [
       "Urdu",
@@ -104,7 +101,6 @@
     "description": "A large online collection of Shia Islamic books organized into subjects including beliefs, biography, hadith, dua, jurisprudence, kids and history.",
     "url": "https://www.hidayatlibrary.com/",
     "featured": true,
-    "official": false,
     "free": true,
     "tags": [
       "Books",

@@ -1,42 +1,60 @@
-# Shia Resource Hub — QA Checklist
+# Shia Resource Hub — Current QA Checklist
 
-Use this checklist for the current static HTML/CSS/JS build. It is intentionally small and focused on the Phase A search/need flows.
+**Last updated:** 19 December 2026  
+**Scope:** Static GitHub Pages website, resource directory, search, learning paths and curation labels.
 
-## Source-level verification
+## Automated checks
 
-- [x] `needs.html` loads without external application dependencies.
-- [x] Need cards link to `resources.html?search=...`.
-- [x] Need links cover child learning, Quran, practice, youth, history, references, video/audio, books, and apps/tools.
-- [x] Resource search accepts both `search` and `q` URL parameters.
-- [x] `js/search.js` loads the five configured resource datasets.
-- [x] Duplicate resource IDs are removed at runtime.
-- [x] Quality data is merged by resource ID.
-- [x] Search covers name, description, type, categories, languages, tags, audience, purpose, needs, goals and age range.
-- [x] Category, language, format, quality and age filters are supported.
-- [x] Relevance/context scoring uses query plus age/language/format/time signals.
-- [x] Resource cards expose Details and safe external Visit links when available.
-- [x] Parent-support context is rendered when structured context is present.
+These checks run in the GitHub Pages deployment workflow:
 
-## Manual browser smoke tests
+- [x] JavaScript syntax validation for all files in `js/*.js`.
+- [x] Resource JSON validation: unique IDs, names, HTTP(S) URLs, metadata shapes and unsupported legacy trust flags.
+- [x] Quality overlays and ranking IDs resolve to known resources.
+- [x] All Learning Path required and optional resource IDs resolve.
+- [x] Every Learning Path has a title, goal, estimated time, preparation guidance and expected outcome.
+- [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
+- [x] Static resource detail page generation for every resource.
+- [x] Sitemap and social preview generation.
+- [x] GitHub Pages artifact upload and deployment.
 
-Final browser smoke tests were executed on the deployed GitHub Pages site on 12 Aug 2026.
+## Code/data checks completed
 
-- [x] Need Discovery: Quran, child learning, Ahlulbayt/history and format-related need links open populated resource searches.
-- [x] Search: Quran, Urdu and Kids searches update results; clear search works.
-- [x] Filters: age, language, format, quality and reset controls work.
-- [x] Parent Support: age + goal + language + format + time context is preserved and starting recommendations appear.
-- [x] Homepage: core search, category, Needs, Parent, Ulema, Kids and Collections routes work.
-- [x] Kids Videos: age, language, Shia channels, playlists/series and Urdu Kids section work.
-- [x] Normal resource search does not show the Parent Support results banner.
-- [x] Ulema shared learning plan preserves selected resource(s), age, goal and task when opened.
-- [x] Resource Details opens the correct `resource.html?id=...` page.
-- [x] Resource Visit opens the valid external HTTPS destination.
+- [x] 98 resource records; 98 unique IDs; no duplicates found.
+- [x] No legacy `verified` or `official` boolean flags remain in resource records or quality overlays.
+- [x] General “Verified” filter and badge removed.
+- [x] “Official source” display requires both evidence URL and review date.
+- [x] Access label is phrased “Listed as free” and includes a changeability note.
+- [x] Learning Path links use static `resource/{id}/` detail routes.
+- [x] Learning Paths and Collections have share controls with path/collection-specific links.
+- [x] Resource search includes Unicode normalization and Roman Urdu aliases.
+- [x] Suggest a Resource form opens a GitHub issue draft for human review; it does not auto-publish listings.
 
-### Remaining QA limitations
+## Historic browser baseline — 12 August 2026
 
-- Automated tests are not available in this plain static project and were not claimed as executed.
-- The final smoke-test report marked all three remaining direct checks as PASS. Core Phase A browser QA can therefore be considered complete.
+The earlier Phase A smoke-test record covered homepage navigation, Needs, Parent Support, Ulema plan sharing, Kids Videos, resource search/filtering and resource detail/visit routes. This is a historic baseline only; it predates the Phase 5 changes and must not be treated as proof that the latest version has been visually tested.
 
-## Phase A disposition
+## Manual checks still required on the current deployment
 
-**Phase A browser QA complete.** No critical broken routes were found in the final smoke test. Continue with the roadmap rather than adding more QA-only work unless a regression appears.
+- [ ] Open homepage, Resources, Learning Paths, Collections, Needs, Parent Support, Kids Videos, Ulema Support, About and How We Curate on a real phone.
+- [ ] Repeat on a desktop browser.
+- [ ] Try search: `Imam Ali`, `Imam Hussain`, `Karbala`, `Urdu lecture`, `Arabic Quran`, `7 saal ke bachay`, `bache ke liye books`.
+- [ ] Confirm filters are applied correctly when a natural-language query is parsed.
+- [ ] Open a static resource detail page from search, use Visit, then return and check that search/filter state is retained.
+- [ ] Share one Learning Path and one Collection; open each shared link in a fresh tab and confirm the correct card is focused.
+- [ ] Test the Suggest a Resource flow up to the GitHub issue draft; do not submit a test issue to the public repository.
+- [ ] Keyboard-only navigation: visible focus, logical order, usable buttons and links.
+- [ ] Screen-reader spot check for navigation, result updates, share status and form labels.
+- [ ] Check contrast in light and dark themes.
+- [ ] Test actual WhatsApp/social preview using the exact deployed URLs; do not infer success from metadata alone.
+- [ ] Check a representative sample of outbound resource links and later run a full link audit.
+
+## Known limitations
+
+- No automated scholarly authentication, hadith grading or source-critical review is performed.
+- External resources can change, move, become paid or disappear after they are listed.
+- CI success verifies build/data/search regression checks and deployment, not the visual experience on every browser/device.
+- Real human usability sessions are still needed; the 68/100 AI evaluation is not a human satisfaction score.
+
+## Release position
+
+The site is suitable to share as a **public discovery directory / beta** with clear scope and trust caveats. Do not present it as a fully verified scholarly library or comprehensive research platform until the outstanding manual, link and content reviews are completed.

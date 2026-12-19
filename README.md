@@ -18,7 +18,7 @@ Prefer a smaller set of high-value, well-described resources over a large uncura
 
 - Responsive homepage with search and navigation
 - Searchable resource directory with relevance scoring, filters, and load more
-- Topic-aware search with English, Arabic-script and common Roman Urdu aliases
+- Topic-aware search with English, Arabic-script and common Roman Urdu aliases, covered by automated regression tests
 - Shareable URL-based searches, resource details, learning paths and collections
 - Static resource detail pages with metadata, Visit, Share and Copy link
 - Featured / recent resources and curated collections

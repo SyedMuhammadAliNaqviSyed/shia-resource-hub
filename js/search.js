@@ -20,7 +20,7 @@ async function getIntentAliases(){return fetch('data/intent-aliases.json').then(
 const fillSelect=(select,values,label)=>{if(!select)return;const current=select.value;select.innerHTML=`<option value="All">All ${label}</option>`+values.sort((a,b)=>a.localeCompare(b)).map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');if(values.includes(current))select.value=current};
 const normalizeText=s=>String(s||'').normalize('NFKC').toLocaleLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[أإآ]/g,'ا');
 const words=s=>normalizeText(s).split(/[^\p{L}\p{N}]+/u).filter(w=>w.length>1);
-const STOP_WORDS=new Set(['the','for','to','a','an','of','and','or','with','in','on','at','by','from','about','please','find','me','my','is','are','ke','ki','ka','ko','liye','kay','kya','hai','hain','mein','ma','mujhe','chahiye','karo','kren','karna','par','se','aur','or','saal','year','years','age','old']);
+const STOP_WORDS=new Set(['the','for','to','a','an','of','and','or','with','in','on','at','by','from','about','please','find','me','my','is','are','ke','ki','ka','ko','liye','kay','kya','hai','hain','mein','ma','mujhe','chahiye','karo','kren','karna','par','se','aur','or','saal','year','years','age','old','al']);
 const fields=r=>[r.name,r.description,r.type,...(r.categories||[]),...(r.languages||[]),...(r.tags||[]),...(r.audience||[]),...(r.purpose||[]),...(r.needs||[]),...(r.goals||[]),...(r.ageRange||[]),...(r.searchTerms||[])].filter(Boolean).join(' ');
 const expandedQueryTokens=(q,aliases={})=>{
   const normalized=normalizeText(q);

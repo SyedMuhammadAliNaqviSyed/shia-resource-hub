@@ -3,7 +3,7 @@ const safeUrl=(value='')=>{try{const u=new URL(value,location.href);return ['htt
 const DATA_PATHS=['data/resources.json','data/additional-resources.json','data/research-resources.json','data/urdu-south-asia-resources.json','data/expansion-batch-01.json','data/expansion-batch-02.json','data/expansion-batch-03.json','data/expansion-batch-04-iran.json'];
 const PAGE_SIZE=24;
 let RANK_MAP=new Map();
-const quality=r=>{const b=[];if(r.verified)b.push('<span class="quality-badge verified">✓ Verified</span>');if(r.official)b.push('<span class="quality-badge official">Official</span>');if(r.free)b.push('<span class="quality-badge free">Free</span>');const rank=RANK_MAP.get(r.id);if(rank>=90)b.push('<span class="quality-badge free">Top pick</span>');return b.join('')};
+const quality=r=>{const b=[];if(r.official)b.push('<span class="quality-badge official">Official</span>');if(r.free)b.push('<span class="quality-badge free">Free</span>');const rank=RANK_MAP.get(r.id);if(rank>=90)b.push('<span class="quality-badge free">Top pick</span>');return b.join('')};
 const ageLabel=a=>({'3-5':'3–5','3–5':'3–5','6-8':'6–8','6–8':'6–8','9-12':'9–12','9–12':'9–12','13-17':'13–17','13–17':'13–17','18+':'18+'}[a]||a);
 const normalizeAge=a=>({'3-5':'3–5','6-8':'6–8','9-12':'9–12','13-17':'13–17'}[a]||a);
 const timeMinutes=v=>({ '5-10':10,'10-20':20,'20-plus':999 }[v]||null);
@@ -13,7 +13,7 @@ const rankScore=r=>{
   if(typeof curated==='number')return curated;
   let s=10;
   if(r.official)s+=25;
-  if(r.verified)s+=15;
+  
   if(r.featured)s+=10;
   if(r.free)s+=5;
   if(r.sourceLevel==='official')s+=12;

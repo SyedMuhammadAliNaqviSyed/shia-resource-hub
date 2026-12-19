@@ -104,6 +104,9 @@ if isinstance(paths, list):
         if not isinstance(path, dict):
             errors.append("learning-paths.json: each path must be an object")
             continue
+        for required_text in ("id", "title", "goal", "estimated_time", "before_you_start", "you_will"):
+            if not str(path.get(required_text) or "").strip():
+                errors.append(f"learning path {path.get('id')!r}: missing {required_text}")
         for field in ("steps", "optional_steps"):
             for rid in path.get(field, []) or []:
                 if rid not in seen:

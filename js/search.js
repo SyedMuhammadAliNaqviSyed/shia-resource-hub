@@ -3,7 +3,7 @@ const safeUrl=(value='')=>{try{const u=new URL(value,location.href);return ['htt
 const DATA_PATHS=['data/resources.json','data/additional-resources.json','data/research-resources.json','data/urdu-south-asia-resources.json','data/expansion-batch-01.json','data/expansion-batch-02.json','data/expansion-batch-03.json','data/expansion-batch-04-iran.json'];
 const PAGE_SIZE=24;
 let RANK_MAP=new Map();
-const quality=r=>{const b=[];if(r.free)b.push('<span class="quality-badge free">Listed as free</span>');const rank=RANK_MAP.get(r.id);if(rank>=90)b.push('<span class="quality-badge source-level">Curated pick</span>');return b.join('')};
+const quality=r=>{const b=[];if(r.official&&r.officialEvidenceUrl&&r.officialCheckedAt)b.push('<span class="quality-badge official">Official source</span>');if(r.free)b.push('<span class="quality-badge free">Listed as free</span>');const rank=RANK_MAP.get(r.id);if(rank>=90)b.push('<span class="quality-badge source-level">Curated pick</span>');return b.join('')};
 const ageLabel=a=>({'3-5':'3–5','3–5':'3–5','6-8':'6–8','6–8':'6–8','9-12':'9–12','9–12':'9–12','13-17':'13–17','13–17':'13–17','18+':'18+'}[a]||a);
 const normalizeAge=a=>({'3-5':'3–5','6-8':'6–8','9-12':'9–12','13-17':'13–17'}[a]||a);
 const timeMinutes=v=>({ '5-10':10,'10-20':20,'20-plus':999 }[v]||null);
@@ -28,7 +28,7 @@ const expandedQueryTokens=(q,aliases={})=>{
   const canonical=[];
   Object.entries(aliases).forEach(([key,terms])=>{
     const list=Array.isArray(terms)?terms:[];
-    const matched=list.some(term=>{const phrase=normalizeText(term);return phrase.length>1&&(normalized===phrase||normalized.includes(phrase))});
+    const queryWords=new Set(words(normalized));const matched=list.some(term=>{const phrase=normalizeText(term),termWords=words(phrase);return phrase.length>1&&(termWords.length>1?(normalized===phrase||normalized.includes(phrase)):queryWords.has(phrase))});
     if(matched){canonical.push(...words(key));const aliasWords=new Set(list.flatMap(words));tokens=tokens.filter(t=>!aliasWords.has(t))}
   });
   return [...new Set([...tokens.filter(t=>!STOP_WORDS.has(t)),...canonical.filter(t=>!STOP_WORDS.has(t))])];

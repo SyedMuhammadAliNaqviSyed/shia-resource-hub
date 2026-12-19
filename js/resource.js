@@ -3,7 +3,7 @@ const safeUrl=(value='')=>{try{const u=new URL(value,location.href);return ['htt
 const DATA_PATHS=['data/resources.json','data/additional-resources.json','data/research-resources.json','data/urdu-south-asia-resources.json','data/expansion-batch-01.json','data/expansion-batch-02.json','data/expansion-batch-03.json','data/expansion-batch-04-iran.json'];
 const QUALITY_PATH='data/quality.json';
 const LAST_KEY='srh-last-resource';
-const quality=r=>{const b=[];if(r.official)b.push('<span class="quality-badge official">Official</span>');if(r.free)b.push('<span class="quality-badge free">Free</span>');return b.join('')};
+const quality=r=>{const b=[];if(r.free)b.push('<span class="quality-badge free">Listed as free</span>');if(r.official&&r.officialEvidenceUrl&&r.officialCheckedAt)b.push('<span class="quality-badge official">Official source</span>');return b.join('')};
 async function getResources(){const [sets,qualityData]=await Promise.all([Promise.all(DATA_PATHS.map(p=>fetch(p).then(r=>r.ok?r.json():[]).catch(()=>[]))),fetch(QUALITY_PATH).then(r=>r.ok?r.json():[]).catch(()=>[])]);const qualityMap=new Map(qualityData.map(x=>[x.id,x]));const seen=new Set();return sets.flat().filter(r=>{if(!r?.id||seen.has(r.id))return false;seen.add(r.id);return true}).map(r=>({...r,...(qualityMap.get(r.id)||{})}))}
 const words=r=>[r.name,r.description,r.type,...(r.categories||[]),...(r.audience||[]),...(r.tags||[]),...(r.languages||[])].join(' ').toLowerCase();
 const guidance=r=>{

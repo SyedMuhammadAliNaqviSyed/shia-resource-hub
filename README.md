@@ -19,7 +19,7 @@ Prefer a smaller set of high-value, well-described resources over a large uncura
 - Responsive homepage with search and navigation
 - Searchable resource directory with relevance scoring, filters, and load more
 - Topic-aware search with English, Arabic-script and common Roman Urdu aliases
-- Shareable URL-based searches, resource details and learning paths
+- Shareable URL-based searches, resource details, learning paths and collections
 - Static resource detail pages with metadata, Visit, Share and Copy link
 - Featured / recent resources and curated collections
 - Need-based discovery, Parent Support, Ulema Support, Youth and Learning Paths

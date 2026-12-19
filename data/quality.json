@@ -1,381 +1,267 @@
 [
   {
-    "id": "al-islam",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "al-islam"
   },
   {
-    "id": "al-islam-quran",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "al-islam-quran"
   },
   {
-    "id": "al-islam-ask",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "al-islam-ask"
   },
   {
-    "id": "al-islam-tv",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "al-islam-tv"
   },
   {
-    "id": "thaqalayn",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "thaqalayn"
   },
   {
-    "id": "thaqalayn-search",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "thaqalayn-search"
   },
   {
-    "id": "thaqalayn-app",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "thaqalayn-app"
   },
   {
-    "id": "sistani",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "sistani"
   },
   {
-    "id": "sistani-laws",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "sistani-laws"
   },
   {
-    "id": "sistani-qa",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "sistani-qa"
   },
   {
-    "id": "world-federation",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "world-federation"
   },
   {
-    "id": "world-federation-resources",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "world-federation-resources"
   },
   {
-    "id": "hawza-online",
-    "official": true,
-    "sourceLevel": "recognized"
+    "id": "hawza-online"
   },
   {
-    "id": "shia-kids",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "shia-kids"
   },
   {
     "id": "shia-kids-printables",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
-    "id": "shia-kids-activities",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "shia-kids-activities"
   },
   {
     "id": "muharram-workbook",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "ziyarat-arbaeen-kids",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "hajj-umrah-kids",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-sadiqain",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
-    "id": "shia-toolkit",
-    "sourceLevel": "recognized"
+    "id": "shia-toolkit"
   },
   {
-    "id": "namaz-shia",
-    "sourceLevel": "recognized"
+    "id": "namaz-shia"
   },
   {
-    "id": "divine-pearls",
-    "sourceLevel": "recognized"
+    "id": "divine-pearls"
   },
   {
-    "id": "wikishia",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "wikishia"
   },
   {
-    "id": "imam-hussain",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "imam-hussain"
   },
   {
-    "id": "islamic-college",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "islamic-college"
   },
   {
-    "id": "imam-us",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "imam-us"
   },
   {
     "id": "shiakids-muharram-printables",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-ashura-colouring",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-arbaeen-comic",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-jamal-arbaeen",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-muharram-story",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-arbaeen-playdough",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-muharram-safar-workbook",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-ziyara-ashura-children",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-salamoji-dua",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-ramadan-quran-tracker",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "shiakids-imam-mahdi-activity",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
-    "id": "shiakids-al-mubin-quran",
-    "official": true,
-    "sourceLevel": "official"
+    "id": "shiakids-al-mubin-quran"
   },
   {
     "id": "313-library",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "al-islam-hadith",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "thaqalayn-quran",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "sistani-books",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "al-islam-duas",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "al-islam-kids",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "duas-org",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "shiabooks-for-children",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "qfatima",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "ahlulbayt-tv",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "balagha-app",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "alhassanain",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "thaqlain-org",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "shia-lectures",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "shia-central",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "shia-companion-app",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "shiamultimedia-urdu",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "shia-muslim-app",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "shia-ziaraat-duas-app",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "islamicmobility",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "hubeali",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "hidayat-library",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "shia-pk-duas",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "khamenei-ir",
-    "official": true,
-    "free": true,
-    "sourceLevel": "official"
+    "free": true
   },
   {
     "id": "noorlib",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "hawzah-net",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "noor-hadith",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "noorsoft",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "tebyan",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "ghaemiyeh",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "eshia-lib",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "islamquest",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   },
   {
     "id": "imam-reza-net",
-    "free": true,
-    "sourceLevel": "recognized"
+    "free": true
   }
 ]

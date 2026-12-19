@@ -17,7 +17,7 @@ const cases = [
   { input: 'Karbala Ashura', q: 'karbala' },
   { input: 'Arabic Quran', q: 'quran', language: 'Arabic' },
   { input: 'bache ke liye books', q: 'kids books', type: 'Book' },
-  { input: 'Imam Hussain', q: 'Imam Hussain' },
+  { input: 'Imam Hussain', q: 'imam hussain' },
   { input: 'اردو', q: '', language: 'Urdu' }
 ];
 

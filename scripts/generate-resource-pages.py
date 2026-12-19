@@ -162,7 +162,7 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
 <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>Shia Resource Hub</span></a>
 <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">☰</button>
 <nav id="siteNav" aria-label="Primary navigation">
-<a href="../../resources.html">Resources</a><a href="../../videos.html">Kids Videos</a><a href="../../learning-paths.html">Learning Paths</a><a href="../../collections.html">Collections</a><a href="../../about.html">About</a>
+<a href="../../resources.html">Resources</a><a href="../../videos.html">Kids Videos</a><a href="../../collections.html">Collections</a><a href="../../needs.html">What do you need?</a><a href="../../parent-support.html">Parent support</a><a href="../../ulema-support.html">Ulema support</a><a href="../../youth.html">Youth</a><a href="../../learning-paths.html">Learning Paths</a><a href="../../about.html">About</a>
 </nav></div></header>
 <main id="main"><section class="section detail-section"><div class="container">
 <a class="back-link" id="backToResults" href="../../resources.html">← Back to resources</a>

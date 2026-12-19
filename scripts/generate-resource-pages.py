@@ -86,8 +86,6 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
         external = ""
 
     badges = []
-    if resource.get("verified"):
-        badges.append('<span class="quality-badge verified">✓ Verified</span>')
     if resource.get("official"):
         badges.append('<span class="quality-badge official">Official</span>')
     if resource.get("free"):

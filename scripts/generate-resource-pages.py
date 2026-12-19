@@ -92,6 +92,8 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
         badges.append('<span class="quality-badge free">Listed as free</span>')
 
     fields = []
+    if resource.get("curationNote"):
+        fields.append(f'<div class="curation-note"><h3>Why this resource may help</h3><p>{esc(resource["curationNote"])}</p></div>')
     if resource.get("free"):
         fields.append('<div class="access-note"><strong>Access note:</strong> This listing is marked as free in the directory. Provider terms and availability can change; check the original site.</div>')
     for label, key in (("Author", "author"), ("Publisher", "publisher")):

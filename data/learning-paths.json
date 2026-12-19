@@ -1,10 +1,263 @@
 [
-  {"id":"quran-beginner-youth-13-17","title":"Quran Starter — Youth","goal":"Build a simple, sustainable Quran learning habit.","audience":["youth"],"age_range":"13–17","level":"beginner","estimated_time":"30–45 minutes","steps":["al-islam-quran","al-islam"],"optional_steps":["thaqalayn-search"],"engagement":["read","listen","reflect"],"language":["English","Urdu"],"status":"active"},
-  {"id":"hadith-research-starter-18-plus","title":"Hadith Research Starter","goal":"Learn a simple workflow for finding and checking a Shia hadith source.","audience":["youth","general","students"],"age_range":"18+","level":"beginner","estimated_time":"30–45 minutes","steps":["thaqalayn","thaqalayn-search"],"optional_steps":["al-islam"],"engagement":["read","research","reflect"],"language":["English","Arabic"],"status":"active"},
-  {"id":"practical-fiqh-starter-18-plus","title":"Practical Fiqh — Start Here","goal":"Find an authoritative starting point for practical Islamic-law questions.","audience":["general","students"],"age_range":"18+","level":"beginner","estimated_time":"20–30 minutes","steps":["sistani","sistani-qa"],"optional_steps":["sistani-laws"],"engagement":["read","research","reflect"],"language":["English","Arabic","Urdu"],"status":"active"},
-  {"id":"kids-family-urdu-start","title":"Family Learning — Urdu Start","goal":"Help a family begin with simple, child-friendly Shia learning resources.","audience":["parent","child","family"],"age_range":"6–8","level":"beginner","estimated_time":"20–30 minutes","steps":["shia-kids","shia-kids-activities"],"optional_steps":["shia-kids-books"],"engagement":["read","activity","discuss"],"language":["English","Urdu"],"status":"active"},
-  {"id":"duas-devotion-starter","title":"Duas & Ziyarat — Daily Start","goal":"Begin a simple daily devotion practice with reliable dua and ziyarat sources.","audience":["general","youth","family"],"age_range":"13–17","level":"beginner","estimated_time":"15–25 minutes","steps":["duas-org","al-islam-duas"],"optional_steps":["ziaraat","divine-pearls"],"engagement":["read","listen","reflect"],"language":["English","Arabic","Urdu"],"status":"active"},
-  {"id":"beliefs-english-youth","title":"Shia Beliefs — English Youth Path","goal":"Build a clear foundation in core Shia beliefs through structured English learning.","audience":["youth","students"],"age_range":"13–17","level":"beginner","estimated_time":"40–60 minutes","steps":["thaqlain-org","wikishia"],"optional_steps":["al-islam","shia-lectures"],"engagement":["watch","read","reflect"],"language":["English"],"status":"active"},
-  {"id":"library-research-desk","title":"Digital Library Desk","goal":"Know where to look first when searching free Shia books and research material.","audience":["students","researchers","general"],"age_range":"18+","level":"beginner","estimated_time":"20–30 minutes","steps":["al-islam","thaqalayn","alhassanain"],"optional_steps":["shia-maktab","rafed","313-library"],"engagement":["read","research"],"language":["English","Arabic","Urdu"],"status":"active"},
-  {"id":"urdu-south-asia-starter","title":"Urdu & South Asia — Start Here","goal":"Find practical Urdu-friendly books, media and apps used by families in Pakistan and India.","audience":["general","family","youth"],"age_range":"13–17","level":"beginner","estimated_time":"20–35 minutes","steps":["shiamultimedia-urdu","hubeali","shia-muslim-app"],"optional_steps":["almuntazar-library","ziaraat","shiakids-sadiqain"],"engagement":["read","listen","practice"],"language":["Urdu","English"],"status":"active"}
+  {
+    "id": "quran-beginner-youth-13-17",
+    "title": "Quran Starter — Youth",
+    "goal": "Build a simple, sustainable Quran learning habit.",
+    "audience": [
+      "youth"
+    ],
+    "age_range": "13–17",
+    "level": "beginner",
+    "estimated_time": "30–45 minutes",
+    "steps": [
+      "al-islam-quran",
+      "al-islam"
+    ],
+    "optional_steps": [
+      "thaqalayn-search"
+    ],
+    "engagement": [
+      "read",
+      "listen",
+      "reflect"
+    ],
+    "language": [
+      "English",
+      "Urdu"
+    ],
+    "status": "active",
+    "before_you_start": "No previous study is required. Choose a quiet moment and a translation or language you can follow.",
+    "you_will": "Know where to begin reading or listening, and have a small repeatable routine for continuing."
+  },
+  {
+    "id": "hadith-research-starter-18-plus",
+    "title": "Hadith Research Starter",
+    "goal": "Learn a simple workflow for finding and checking a Shia hadith source.",
+    "audience": [
+      "youth",
+      "general",
+      "students"
+    ],
+    "age_range": "18+",
+    "level": "beginner",
+    "estimated_time": "30–45 minutes",
+    "steps": [
+      "thaqalayn",
+      "thaqalayn-search"
+    ],
+    "optional_steps": [
+      "al-islam"
+    ],
+    "engagement": [
+      "read",
+      "research",
+      "reflect"
+    ],
+    "language": [
+      "English",
+      "Arabic"
+    ],
+    "status": "active",
+    "before_you_start": "Bring one topic or question you want to investigate. Be ready to record the book, chapter and reference details you find.",
+    "you_will": "Be able to locate a narration in a digital collection, follow its citation, and distinguish finding a text from independently judging its authenticity."
+  },
+  {
+    "id": "practical-fiqh-starter-18-plus",
+    "title": "Practical Fiqh — Start Here",
+    "goal": "Find an authoritative starting point for practical Islamic-law questions.",
+    "audience": [
+      "general",
+      "students"
+    ],
+    "age_range": "18+",
+    "level": "beginner",
+    "estimated_time": "20–30 minutes",
+    "steps": [
+      "sistani",
+      "sistani-qa"
+    ],
+    "optional_steps": [
+      "sistani-laws"
+    ],
+    "engagement": [
+      "read",
+      "research",
+      "reflect"
+    ],
+    "language": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "status": "active",
+    "before_you_start": "Know which marjaʿ's guidance you follow, if applicable. For a personal ruling, use that office's official source rather than relying on a directory summary.",
+    "you_will": "Know where to look for official practical-law guidance and how to keep the original office and question context attached."
+  },
+  {
+    "id": "kids-family-urdu-start",
+    "title": "Family Learning — Urdu Start",
+    "goal": "Help a family begin with simple, child-friendly Shia learning resources.",
+    "audience": [
+      "parent",
+      "child",
+      "family"
+    ],
+    "age_range": "6–8",
+    "level": "beginner",
+    "estimated_time": "20–30 minutes",
+    "steps": [
+      "shia-kids",
+      "shia-kids-activities"
+    ],
+    "optional_steps": [
+      "shia-kids-books"
+    ],
+    "engagement": [
+      "read",
+      "activity",
+      "discuss"
+    ],
+    "language": [
+      "English",
+      "Urdu"
+    ],
+    "status": "active",
+    "before_you_start": "A parent or caregiver should join the child and choose a short, age-appropriate activity together.",
+    "you_will": "Find a child-oriented starting resource, try one short activity, and have a simple conversation about what the child learned."
+  },
+  {
+    "id": "duas-devotion-starter",
+    "title": "Duas & Ziyarat — Daily Start",
+    "goal": "Begin a simple daily devotion practice with reliable dua and ziyarat sources.",
+    "audience": [
+      "general",
+      "youth",
+      "family"
+    ],
+    "age_range": "13–17",
+    "level": "beginner",
+    "estimated_time": "15–25 minutes",
+    "steps": [
+      "duas-org",
+      "al-islam-duas"
+    ],
+    "optional_steps": [
+      "ziaraat",
+      "divine-pearls"
+    ],
+    "engagement": [
+      "read",
+      "listen",
+      "reflect"
+    ],
+    "language": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "status": "active",
+    "before_you_start": "Choose a dua or ziyarat you want to explore, and a language or translation you can understand.",
+    "you_will": "Find a text and supporting explanation or audio, then choose a manageable way to continue your own devotional learning."
+  },
+  {
+    "id": "beliefs-english-youth",
+    "title": "Shia Beliefs — English Youth Path",
+    "goal": "Build a clear foundation in core Shia beliefs through structured English learning.",
+    "audience": [
+      "youth",
+      "students"
+    ],
+    "age_range": "13–17",
+    "level": "beginner",
+    "estimated_time": "40–60 minutes",
+    "steps": [
+      "thaqlain-org",
+      "wikishia"
+    ],
+    "optional_steps": [
+      "al-islam",
+      "shia-lectures"
+    ],
+    "engagement": [
+      "watch",
+      "read",
+      "reflect"
+    ],
+    "language": [
+      "English"
+    ],
+    "status": "active",
+    "before_you_start": "No prior specialist knowledge is needed. Keep a notebook for unfamiliar terms and questions.",
+    "you_will": "Identify introductory explanations of core beliefs and make a short list of concepts you want to explore further."
+  },
+  {
+    "id": "library-research-desk",
+    "title": "Digital Library Desk",
+    "goal": "Know where to look first when searching free Shia books and research material.",
+    "audience": [
+      "students",
+      "researchers",
+      "general"
+    ],
+    "age_range": "18+",
+    "level": "beginner",
+    "estimated_time": "20–30 minutes",
+    "steps": [
+      "al-islam",
+      "thaqalayn",
+      "alhassanain"
+    ],
+    "optional_steps": [
+      "shia-maktab",
+      "rafed",
+      "313-library"
+    ],
+    "engagement": [
+      "read",
+      "research"
+    ],
+    "language": [
+      "English",
+      "Arabic",
+      "Urdu"
+    ],
+    "status": "active",
+    "before_you_start": "Choose a research topic and write down two or three useful search terms, including alternative spellings where relevant.",
+    "you_will": "Know how to start with digital libraries, compare available editions and publication details, and record citations for follow-up."
+  },
+  {
+    "id": "urdu-south-asia-starter",
+    "title": "Urdu & South Asia — Start Here",
+    "goal": "Find practical Urdu-friendly books, media and apps used by families in Pakistan and India.",
+    "audience": [
+      "general",
+      "family",
+      "youth"
+    ],
+    "age_range": "13–17",
+    "level": "beginner",
+    "estimated_time": "20–35 minutes",
+    "steps": [
+      "shiamultimedia-urdu",
+      "hubeali",
+      "shia-muslim-app"
+    ],
+    "optional_steps": [
+      "almuntazar-library",
+      "ziaraat",
+      "shiakids-sadiqain"
+    ],
+    "engagement": [
+      "read",
+      "listen",
+      "practice"
+    ],
+    "language": [
+      "Urdu",
+      "English"
+    ],
+    "status": "active",
+    "before_you_start": "Choose whether you prefer reading, listening or watching, and the language you are most comfortable using.",
+    "you_will": "Find Urdu-friendly starting points and identify a practical next resource for your own learning or family."
+  }
 ]

@@ -2,7 +2,7 @@
 
 **Project:** Shia Resource Hub  
 **Date:** 19 December 2026  
-**Status:** Implementation in progress / code updates committed to `main`
+**Status:** Phase 5 implementation deployed; manual device and human-user QA remains
 
 ## 1. Evaluation context
 
@@ -89,6 +89,8 @@ The directory now contains **98 unique resource records**.
 - Added share controls to Learning Path and Collection cards.
 - Shared links use path/collection-specific URL fragments and scroll/focus the selected card on arrival.
 - Added accessible pressed states for path filters and live status messages for share feedback.
+- Added a preparation section and a plain-language expected outcome to all eight Learning Paths, so visitors can judge whether a path suits them before starting.
+- Updated the deployment data validator to require these preparation and outcome fields on every path.
 - Added a human user-testing guide so the 68/100 AI persona assessment can be followed by actual task-based testing.
 
 ## 6. Validation performed
@@ -105,7 +107,7 @@ The directory now contains **98 unique resource records**.
 
 These are code/data-level checks. They do not replace browser QA, actual device testing or independent review of outbound resource content.
 
-GitHub Actions run **#357** successfully deployed commit `47d61f5bc48d45f06f12f9023d63af39d0342305`. It passed JavaScript syntax checks, resource-data validation (**98 unique resources, 61 quality overlays, 8 Learning Paths**), all **8 natural-language search regression tests**, generation of 98 static resource pages and the social preview image, artifact upload, and GitHub Pages deployment. This confirms the production build and deployment pipeline; it does not replace visual browser, device, screen-reader or outbound-link testing.
+GitHub Actions run **#363** successfully deployed the latest Phase 5 updates. It passed JavaScript syntax checks, resource-data validation (**98 unique resources, 61 quality overlays, 8 Learning Paths**), all **8 natural-language search regression tests**, generation of 98 static resource pages and the social preview image, artifact upload, and GitHub Pages deployment. The validator now also checks that all eight paths have preparation guidance and expected outcomes. This confirms the production build and deployment pipeline; it does not replace visual browser, device, screen-reader or outbound-link testing.
 
 ## 7. Still outstanding
 

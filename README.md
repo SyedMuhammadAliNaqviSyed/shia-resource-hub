@@ -42,4 +42,4 @@ Read [How we curate](curation.html) and the [Resource Curation & Trust Standards
 
 **Public directory / ongoing improvement.** Core discovery flows are in place; search coverage, link checks, accessibility and real-user testing remain ongoing work.
 
-See [Phase 5 User Experience Audit](docs/PHASE-5-USER-EXPERIENCE-AUDIT.md) for the current findings and remaining QA.
+See the [Phase 5 User Experience Audit](docs/PHASE-5-USER-EXPERIENCE-AUDIT.md) for current findings, and the [Human User Testing Guide](docs/HUMAN-USER-TESTING-GUIDE.md) for real-world usability sessions.

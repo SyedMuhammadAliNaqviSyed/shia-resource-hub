@@ -187,16 +187,16 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
 <p class="copyright">Built as a community-first resource directory.</p></div></footer>
 <script src="../../js/theme.js"></script>
 <script>
-document.addEventListener('DOMContentLoaded',()=>{
+document.addEventListener('DOMContentLoaded',()=>{{
  const menu=document.getElementById('menuToggle'),nav=document.getElementById('siteNav');
- if(menu&&nav)menu.onclick=()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu')};
+ if(menu&&nav)menu.onclick=()=>{{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu')}};
  const back=document.getElementById('backToResults');
  const from=new URLSearchParams(location.search).get('from');
- if(back&&from){try{const target=new URL(from,location.href);const resources=new URL('../../resources.html',location.href);if(target.origin===location.origin&&target.pathname===resources.pathname)back.href=target.href}catch{}}
- const copy=async()=>{try{await navigator.clipboard.writeText(location.href);const b=document.getElementById('copyLinkBtn');if(b){b.textContent='Copied!';setTimeout(()=>b.textContent='Copy link',1400)}}catch{}};
+ if(back&&from){{try{{const target=new URL(from,location.href);const resources=new URL('../../resources.html',location.href);if(target.origin===location.origin&&target.pathname===resources.pathname)back.href=target.href}}catch{{}}}}
+ const copy=async()=>{{try{{await navigator.clipboard.writeText(location.href);const b=document.getElementById('copyLinkBtn');if(b){{b.textContent='Copied!';setTimeout(()=>b.textContent='Copy link',1400)}}}}catch{{}}}};
  document.getElementById('copyLinkBtn')?.addEventListener('click',copy);
- document.getElementById('shareBtn')?.addEventListener('click',async()=>{const data={title:document.title,text:document.querySelector('meta[name="description"]')?.content||'',url:location.href};if(navigator.share){try{await navigator.share(data)}catch{}}else copy()});
-});
+ document.getElementById('shareBtn')?.addEventListener('click',async()=>{{const data={{title:document.title,text:document.querySelector('meta[name="description"]')?.content||'',url:location.href}};if(navigator.share){{try{{await navigator.share(data)}}catch{{}}}}else copy()}});
+}});
 </script>
 </body></html>'''
 

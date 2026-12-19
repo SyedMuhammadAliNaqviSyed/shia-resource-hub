@@ -130,7 +130,7 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
         f'<a class="button" href="{esc(external)}" target="_blank" rel="noopener noreferrer">Visit original resource →</a>'
         if external else ""
     )
-    return f'''<!doctype html>
+    return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -198,7 +198,7 @@ document.addEventListener('DOMContentLoaded',()=>{{
  document.getElementById('shareBtn')?.addEventListener('click',async()=>{{const data={{title:document.title,text:document.querySelector('meta[name="description"]')?.content||'',url:location.href}};if(navigator.share){{try{{await navigator.share(data)}}catch{{}}}}else copy()}});
 }});
 </script>
-</body></html>'''
+</body></html>"""
 
 
 def make_social_preview(path: Path) -> None:

@@ -1,36 +1,381 @@
 [
-  {"id":"al-islam","verified":true,"official":true,"sourceLevel":"official"},{"id":"al-islam-quran","verified":true,"official":true,"sourceLevel":"official"},{"id":"al-islam-ask","verified":true,"official":true,"sourceLevel":"official"},{"id":"al-islam-tv","verified":true,"official":true,"sourceLevel":"official"},{"id":"thaqalayn","verified":true,"official":true,"sourceLevel":"official"},{"id":"thaqalayn-search","verified":true,"official":true,"sourceLevel":"official"},{"id":"thaqalayn-app","verified":true,"official":true,"sourceLevel":"official"},{"id":"sistani","verified":true,"official":true,"sourceLevel":"official"},{"id":"sistani-laws","verified":true,"official":true,"sourceLevel":"official"},{"id":"sistani-qa","verified":true,"official":true,"sourceLevel":"official"},{"id":"world-federation","verified":true,"official":true,"sourceLevel":"official"},{"id":"world-federation-resources","verified":true,"official":true,"sourceLevel":"official"},{"id":"hawza-online","verified":true,"official":true,"sourceLevel":"recognized"},{"id":"shia-kids","verified":true,"official":true,"sourceLevel":"official"},{"id":"shia-kids-printables","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shia-kids-activities","verified":true,"official":true,"sourceLevel":"official"},{"id":"muharram-workbook","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"ziyarat-arbaeen-kids","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"hajj-umrah-kids","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-sadiqain","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shia-toolkit","verified":true,"sourceLevel":"recognized"},{"id":"namaz-shia","verified":true,"sourceLevel":"recognized"},{"id":"divine-pearls","verified":true,"sourceLevel":"recognized"},{"id":"wikishia","verified":true,"official":true,"sourceLevel":"official"},{"id":"imam-hussain","verified":true,"official":true,"sourceLevel":"official"},{"id":"islamic-college","verified":true,"official":true,"sourceLevel":"official"},{"id":"imam-us","verified":true,"official":true,"sourceLevel":"official"},{"id":"shiakids-muharram-printables","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-ashura-colouring","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-arbaeen-comic","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-jamal-arbaeen","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-muharram-story","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-arbaeen-playdough","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-muharram-safar-workbook","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-ziyara-ashura-children","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-salamoji-dua","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-ramadan-quran-tracker","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-imam-mahdi-activity","verified":true,"official":true,"free":true,"sourceLevel":"official"},{"id":"shiakids-al-mubin-quran","verified":true,"official":true,"sourceLevel":"official"},
-  {"id":"313-library","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"al-islam-hadith","verified":true,"official":true,"free":true,"sourceLevel":"official"},
-  {"id":"thaqalayn-quran","verified":true,"official":true,"free":true,"sourceLevel":"official"},
-  {"id":"sistani-books","verified":true,"official":true,"free":true,"sourceLevel":"official"},
-  {"id":"al-islam-duas","verified":true,"official":true,"free":true,"sourceLevel":"official"},
-  {"id":"al-islam-kids","verified":true,"official":true,"free":true,"sourceLevel":"official"},
-  {"id":"duas-org","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"shiabooks-for-children","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"qfatima","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"ahlulbayt-tv","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"balagha-app","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"alhassanain","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"thaqlain-org","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"shia-lectures","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"shia-central","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"shia-companion-app","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"shiamultimedia-urdu","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"shia-muslim-app","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"shia-ziaraat-duas-app","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"islamicmobility","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"hubeali","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"hidayat-library","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"shia-pk-duas","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"khamenei-ir","verified":true,"official":true,"free":true,"sourceLevel":"official"},
-  {"id":"noorlib","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"hawzah-net","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"noor-hadith","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"noorsoft","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"tebyan","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"ghaemiyeh","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"eshia-lib","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"islamquest","verified":true,"free":true,"sourceLevel":"recognized"},
-  {"id":"imam-reza-net","verified":true,"free":true,"sourceLevel":"recognized"}
+  {
+    "id": "al-islam",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "al-islam-quran",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "al-islam-ask",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "al-islam-tv",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "thaqalayn",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "thaqalayn-search",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "thaqalayn-app",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "sistani",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "sistani-laws",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "sistani-qa",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "world-federation",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "world-federation-resources",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "hawza-online",
+    "official": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shia-kids",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shia-kids-printables",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shia-kids-activities",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "muharram-workbook",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "ziyarat-arbaeen-kids",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "hajj-umrah-kids",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-sadiqain",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shia-toolkit",
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "namaz-shia",
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "divine-pearls",
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "wikishia",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "imam-hussain",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "islamic-college",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "imam-us",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-muharram-printables",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-ashura-colouring",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-arbaeen-comic",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-jamal-arbaeen",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-muharram-story",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-arbaeen-playdough",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-muharram-safar-workbook",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-ziyara-ashura-children",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-salamoji-dua",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-ramadan-quran-tracker",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-imam-mahdi-activity",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "shiakids-al-mubin-quran",
+    "official": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "313-library",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "al-islam-hadith",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "thaqalayn-quran",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "sistani-books",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "al-islam-duas",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "al-islam-kids",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "duas-org",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shiabooks-for-children",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "qfatima",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "ahlulbayt-tv",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "balagha-app",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "alhassanain",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "thaqlain-org",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shia-lectures",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shia-central",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shia-companion-app",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shiamultimedia-urdu",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shia-muslim-app",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shia-ziaraat-duas-app",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "islamicmobility",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "hubeali",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "hidayat-library",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "shia-pk-duas",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "khamenei-ir",
+    "official": true,
+    "free": true,
+    "sourceLevel": "official"
+  },
+  {
+    "id": "noorlib",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "hawzah-net",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "noor-hadith",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "noorsoft",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "tebyan",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "ghaemiyeh",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "eshia-lib",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "islamquest",
+    "free": true,
+    "sourceLevel": "recognized"
+  },
+  {
+    "id": "imam-reza-net",
+    "free": true,
+    "sourceLevel": "recognized"
+  }
 ]

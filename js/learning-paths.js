@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const sharePath=async(button,path)=>{
     const url=shareUrl(path.id);
     if(navigator.share){try{await navigator.share({title:path.title,text:path.goal,url});return}catch(error){if(error?.name==='AbortError')return}}
-    const status=button.parentElement.querySelector('[data-share-status]');
+    const status=button.closest('.path-card')?.querySelector('[data-share-status]');
     try{await copyText(url);button.textContent='Link copied';if(status)status.textContent='Shareable learning-path link copied.'}
     catch{if(status)status.textContent='Could not copy automatically. Use the page address and the path heading link.'}
     window.setTimeout(()=>{button.textContent='Share this path'},1800);

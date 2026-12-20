@@ -270,5 +270,75 @@
       "Islamic laws"
     ],
     "curationNote": "The provider organizes topical lectures and majalis. Review the individual lecturer, subject and references before relying on any religious or jurisprudential explanation."
+  },
+  {
+    "id": "maktabat-al-wilayah",
+    "name": "Maktabat al-Wilayah — Shia & Hawza Library",
+    "type": "App",
+    "categories": [
+      "Apps",
+      "Books",
+      "Hadith",
+      "Quran",
+      "Fiqh",
+      "Research",
+      "Learning"
+    ],
+    "languages": [
+      "English",
+      "Urdu",
+      "Arabic",
+      "Persian"
+    ],
+    "audience": [
+      "General",
+      "Students",
+      "Researchers",
+      "Hawza Students"
+    ],
+    "description": "An Android library app presented by Team Wilayat TV. Its Google Play listing describes more than 13,000 Shia books and 7,000 Sunni books, full-text search across more than 11 million pages, and material covering Quran, tafsir, hadith, fiqh, usul, aqaid, history, rijal, duas and ziyarat. The app also lists a Hawza study section with recorded lessons and a Wilayat TV live stream.",
+    "url": "https://play.google.com/store/apps/details?id=com.wilayah.library",
+    "featured": false,
+    "free": true,
+    "publisher": "Team Wilayat TV",
+    "addedAt": "2026-12-21",
+    "updatedAt": "2026-11-18",
+    "tags": [
+      "Shia Library",
+      "Hawza",
+      "Urdu Books",
+      "Arabic Books",
+      "Persian Books",
+      "Hadith",
+      "Quran",
+      "Tafsir",
+      "Fiqh",
+      "Usul",
+      "Aqaid",
+      "Rijal",
+      "Duas",
+      "Ziyarat",
+      "Wilayat TV",
+      "Comparative Study"
+    ],
+    "searchTerms": [
+      "Maktabat al-Wilayah",
+      "Maktabatul Wilayah",
+      "Wilayat Library",
+      "Shia Library App",
+      "Hawza Library",
+      "Hawza Books",
+      "Urdu Shia Books",
+      "Arabic Shia Books",
+      "Persian Shia Books",
+      "Nahj al-Balagha",
+      "Al-Kafi",
+      "Bihar al-Anwar",
+      "Wasail al-Shia",
+      "Mafatih al-Jinan",
+      "Shia Sunni comparative library",
+      "Team Wilayat TV"
+    ],
+    "curationNote": "The developer's Google Play description presents this as a combined Shia and Sunni library and describes the listed collection sizes and features. Book availability, translations, offline access and app features may change; consult the store listing and in-app details. Inclusion does not authenticate individual texts or editions."
   }
 ]

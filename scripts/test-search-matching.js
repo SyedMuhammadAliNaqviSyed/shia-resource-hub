@@ -47,6 +47,13 @@ for (const test of focusedCases) {
 }
 
 
+const appResource = byId('maktabat-al-wilayah');
+assert.ok(appResource, 'Maktabat al-Wilayah should be in the resource directory');
+assert.equal(appResource.publisher, 'Team Wilayat TV');
+const appTokens = matching.expandedQueryTokens('Urdu Hawza Shia library', {});
+const appMatches = matching.matchDetails(appResource, appTokens);
+assert.deepEqual(Array.from(appMatches.unmatched), [], 'Maktabat al-Wilayah should support its focused discovery terms');
+
 const moreFocusedCases = [
   { id: 'azadariverse-devotional-archive', query: 'Urdu noha lyrics' },
   { id: 'shiaviews-urdu-majalis-lectures', query: 'Urdu majalis lectures' },

@@ -1,5 +1,5 @@
 /* Shia Resource Hub — offline shell with fresh-page navigation */
-const CACHE = 'srh-shell-v2';
+const CACHE = 'srh-shell-v3';
 const SHELL = [
   './',
   './index.html',

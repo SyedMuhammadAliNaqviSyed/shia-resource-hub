@@ -12,6 +12,7 @@ import json
 import urllib.error
 import urllib.request
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILES = [
@@ -44,27 +45,12 @@ def request_url(url: str, method: str) -> tuple[int | None, str, str]:
         return None, url, str(getattr(exc, "reason", exc))
 
 
-def check_url(url: str) -> dict[str, str | int]:
-    status, final_url, detail = request_url(url, "HEAD")
-    method = "HEAD"
-    if status in (405, 501):
-        status, final_url, detail = request_url(url, "GET")
-        method = "GET (range fallback)"
-
-    if status is None:
-        classification = "network_error"
-    elif 200 <= status < 400:
-        classification = "reachable"
-    elif status in (401, 403, 407, 429):
-        classification = "blocked_or_rate_limited"
-    elif status in (404, 410):
-        classification = "not_found"
-    elif 500 <= status < 600:
-        classification = "server_error"
-    elif 400 <= status < 500:
-        classification = "client_error_review"
-    else:
-        classification = "uncertain"
+def classify_response(url: str, status: int | None, final_url: str) -> str:
+    source_host = (urlsplit(url).hostname or "").lower().removeprefix("www.")
+    final_host = (urlsplit(final_url).hostname or "").lower().removeprefix("www.")
+    if source_host and final_host and source_host != final_host:
+        return "redirected_external"
+    classification = classify_response(url, status, final_url)
 
     return {
         "url": url,
@@ -111,14 +97,14 @@ def main() -> None:
         "",
         "## Important interpretation",
         "",
-        "This is an automated availability snapshot, not a scholarly review or a guarantee that a resource is safe, accurate, free, or permanently available. Some providers block automated requests. A 401/403/429 response, timeout, or server error must be reviewed before any listing is changed. No resource record is modified by this workflow.",
+        "This is an automated availability snapshot, not a scholarly review or a guarantee that a resource is safe, accurate, free, or permanently available. Some providers block automated requests. A cross-domain redirect, 401/403/429 response, timeout, or server error must be reviewed before any listing is changed. Cross-domain redirects are highlighted separately even when the final response is otherwise successful. No resource record is modified by this workflow.",
         "",
         "## Summary",
         "",
         "| Result | Count |",
         "|---|---:|",
     ]
-    for key in ("reachable", "not_found", "blocked_or_rate_limited", "server_error", "client_error_review", "network_error", "uncertain"):
+    for key in ("reachable", "not_found", "redirected_external", "blocked_or_rate_limited", "server_error", "client_error_review", "network_error", "uncertain"):
         lines.append(f"| {key.replace('_', ' ')} | {counts.get(key, 0)} |")
 
     needs_review = [r for r in results if r["classification"] != "reachable"]

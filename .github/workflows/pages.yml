@@ -31,6 +31,8 @@ jobs:
           python -c "import ast, pathlib; [ast.parse(p.read_text(encoding='utf-8'), filename=str(p)) for p in pathlib.Path('scripts').glob('*.py')]"
       - name: Validate resource data
         run: python scripts/validate-resource-data.py
+      - name: Test external link-health classification
+        run: python scripts/test-link-health.py
       - name: Test natural-language search
         run: |
           node scripts/test-smart-query.js

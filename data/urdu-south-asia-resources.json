@@ -53,49 +53,6 @@
     "primaryLanguage": "Urdu"
   },
   {
-    "id": "shiamultimedia-urdu",
-    "name": "ShiaMultimedia — Urdu Books & Media",
-    "type": "Website",
-    "categories": [
-      "Books",
-      "Learning",
-      "Video"
-    ],
-    "languages": [
-      "Urdu",
-      "English"
-    ],
-    "audience": [
-      "General",
-      "Students",
-      "Families"
-    ],
-    "description": "Urdu and English Shia multimedia library with downloadable books, lectures, marsiya, Quran recitations and video material popular among South Asian users.",
-    "url": "https://shiamultimedia.com/",
-    "featured": true,
-    "tags": [
-      "Urdu",
-      "Books",
-      "Lectures",
-      "Marsiya",
-      "Pakistan",
-      "India"
-    ],
-    "free": true,
-    "addedAt": "2026-08-21",
-    "searchTerms": [
-      "Urdu audio",
-      "Urdu translation",
-      "Nahj al-Balagha",
-      "Nahjul Balagha",
-      "Khutbaat",
-      "Maktoob",
-      "Aqwal",
-      "Marsiya",
-      "Urdu lectures"
-    ]
-  },
-  {
     "id": "almuntazar-urdu",
     "name": "Almuntazar Urdu",
     "type": "Website",
@@ -210,54 +167,6 @@
     "addedAt": "2026-08-21"
   },
   {
-    "id": "shiamultimedia-nahjul-balagha-urdu",
-    "name": "Nahj al-Balagha — Urdu Audio Translation (ShiaMultimedia)",
-    "type": "Audio",
-    "categories": [
-      "Audio",
-      "Books",
-      "Learning"
-    ],
-    "languages": [
-      "Urdu",
-      "English"
-    ],
-    "audience": [
-      "General",
-      "Students",
-      "Youth"
-    ],
-    "description": "A dedicated ShiaMultimedia page for Nahj al-Balagha, with Urdu and English audio translations of sermons, letters and sayings attributed to Imam Ali (a). The page also provides written section listings; check the provider page for available recordings.",
-    "url": "https://shiamultimedia.com/nahjulbalagah2.html",
-    "featured": false,
-    "tags": [
-      "Nahj al-Balagha",
-      "Imam Ali",
-      "Urdu Audio",
-      "English Audio",
-      "Sermons",
-      "Khutbaat",
-      "Letters",
-      "Maktoob",
-      "Sayings",
-      "Aqwal"
-    ],
-    "searchTerms": [
-      "Nahj al-Balagha",
-      "Nahjul Balagha",
-      "Nahjul Balagah",
-      "Imam Ali",
-      "Ali ibn Abi Talib",
-      "Amir al-Momineen",
-      "Urdu translation",
-      "Urdu audio",
-      "Khutbaat",
-      "Maktoob",
-      "Aqwal"
-    ],
-    "curationNote": "A focused provider page for Urdu and English audio translations of Nahj al-Balagha. This directory entry describes the provider's page and does not authenticate individual narrations or recordings."
-  },
-  {
     "id": "azadariverse-devotional-archive",
     "name": "AzadariVerse — Noha, Marsiya & Devotional Literature Archive",
     "type": "Website",
@@ -361,47 +270,5 @@
       "Islamic laws"
     ],
     "curationNote": "The provider organizes topical lectures and majalis. Review the individual lecturer, subject and references before relying on any religious or jurisprudential explanation."
-  },
-  {
-    "id": "shiamultimedia-written-nohay",
-    "name": "Written Nohay — ShiaMultimedia",
-    "type": "Website",
-    "categories": [
-      "Books",
-      "Learning"
-    ],
-    "languages": [
-      "Urdu"
-    ],
-    "audience": [
-      "General",
-      "Families",
-      "Students"
-    ],
-    "description": "A focused ShiaMultimedia page listing written nohay and related devotional poetry collections, with selected entries identifying poets and collection titles.",
-    "url": "https://shiamultimedia.com/writtennohay.html",
-    "featured": false,
-    "tags": [
-      "Noha",
-      "Nohay",
-      "Nauha",
-      "Written Noha",
-      "Urdu",
-      "Marsiya",
-      "Poetry",
-      "Karbala",
-      "Azadari"
-    ],
-    "searchTerms": [
-      "Urdu nohay",
-      "Written nohay",
-      "Noha lyrics",
-      "Nauha",
-      "Marsiya",
-      "Rehan Azmi",
-      "Akhtar Chinioti",
-      "Karbala"
-    ],
-    "curationNote": "This is a provider page listing written devotional works. Check each linked item for its own author credit, edition and access terms."
   }
 ]

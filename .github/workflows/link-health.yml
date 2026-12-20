@@ -27,6 +27,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test link-health classification
+        run: python scripts/test-link-health.py
       - name: Check external resource URLs
         run: python scripts/check-external-links.py
       - name: Upload link health report

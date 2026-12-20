@@ -19,6 +19,7 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Static resource detail page generation for every resource.
 - [x] Resource directory shows a visible retry state if a required dataset fails; detail and Learning Path pages no longer silently render partial resource datasets.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
+- [x] Added a separate weekly external-link health workflow; it reports status snapshots without auto-removing or verifying resources.
 - [x] Sitemap and social preview generation.
 - [x] GitHub Pages artifact upload and deployment (latest collection, language-metadata and data-loading update: see the latest successful Pages workflow run).
 - [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.
@@ -59,7 +60,7 @@ The earlier Phase A smoke-test record covered homepage navigation, Needs, Parent
 - [ ] Screen-reader spot check for navigation, result updates, share status and form labels.
 - [ ] Check contrast in light and dark themes.
 - [ ] Test actual WhatsApp/social preview using the exact deployed URLs; do not infer success from metadata alone.
-- [ ] Check a representative sample of outbound resource links and later run a full link audit.
+- [ ] Review the scheduled external-link report and manually inspect links marked broken or uncertain; HTTP blocks, rate limits and timeouts are not proof that a resource is gone.
 
 ## Metadata coverage findings
 

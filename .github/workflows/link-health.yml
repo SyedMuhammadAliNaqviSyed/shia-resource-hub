@@ -1,0 +1,38 @@
+name: External resource link health
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  push:
+    paths:
+      - "scripts/check-external-links.py"
+      - ".github/workflows/link-health.yml"
+      - "data/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: external-link-health
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check external resource URLs
+        run: python scripts/check-external-links.py
+      - name: Upload link health report
+        uses: actions/upload-artifact@v4
+        with:
+          name: external-link-health-report
+          path: link-health-report.md
+          if-no-files-found: error
+          retention-days: 30

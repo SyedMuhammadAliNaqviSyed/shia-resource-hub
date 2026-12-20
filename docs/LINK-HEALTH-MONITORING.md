@@ -1,0 +1,21 @@
+# External Link Health Monitoring
+
+The repository runs a separate, read-only link-health workflow every Monday at 03:00 UTC. It also runs when the checker, workflow or resource JSON data changes.
+
+## What it checks
+
+- Reads the eight resource datasets and deduplicates external HTTP(S) URLs.
+- Sends HTTP HEAD requests, using a small ranged GET only when a provider rejects HEAD with 405 or 501.
+- Uses a bounded timeout and limited concurrency.
+- Classifies reachable, not-found, blocked/rate-limited, server-error, client-error, network-error and uncertain responses.
+- Uploads a Markdown report as a GitHub Actions artifact for 30 days.
+
+## What it does not do
+
+- It does not edit resource JSON, remove listings, open issues, or mark a resource verified.
+- It does not assess religious authenticity, scholarly quality, copyright, safety, free access or content accuracy.
+- It cannot distinguish every provider-side bot block from a genuine access problem.
+
+## Human review
+
+Treat 404 and 410 as candidates for manual checking, not automatic deletion. Retry uncertain results later and open the destination in a normal browser. 401, 403, 429, timeouts and 5xx responses are not sufficient evidence that a resource should be removed. Record any approved correction separately and preserve the original provider context.

@@ -15,12 +15,14 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Optional `primaryLanguage` metadata must match one of the resource's listed languages.
 - [x] Every Learning Path has a title, goal, estimated time, preparation guidance and expected outcome.
 - [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
+- [x] Search matching regression coverage for dedicated Nahj al-Balagha Urdu audio, nohay/majalis, and Imam Ali/Ghadir/Wilayah queries.
 - [x] Python syntax validation for all build/validation scripts (AST parse; no bytecode files added to the site artifact).
 - [x] Static resource detail page generation for every resource (99 resource records).
 - [x] Resource directory shows a visible retry state if a required dataset fails; detail and Learning Path pages no longer silently render partial resource datasets.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
 - [x] Added a separate weekly external-link health workflow; it reports status snapshots without auto-removing or verifying resources.
-- [x] First link-health snapshot (run #1): 98 unique URLs checked — 80 reachable, 11 blocked/rate-limited, 6 network errors and 1 server error; no 404/410 response was observed. The 18 non-reachable/uncertain results need human review and are not proof of broken links.
+- [x] First link-health snapshot (run #1): 98 unique URLs checked — 80 reachable, 11 blocked/rate-limited, 6 network errors and 1 server error; no 404/410 response was observed.
+- [x] Second link-health snapshot (run #2): 99 unique URLs checked — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; no 404/410 response was observed. The 17 non-reachable/uncertain results need human review and are not proof of broken links. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50673893270).
 - [x] Sitemap and social preview generation.
 - [x] GitHub Pages artifact upload and deployment (latest collection, language-metadata and data-loading update: see the latest successful Pages workflow run).
 - [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.

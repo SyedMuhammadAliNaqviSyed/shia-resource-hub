@@ -23,3 +23,7 @@ Treat 404 and 410 as candidates for manual checking, not automatic deletion. Ret
 ## First baseline run
 
 The first scheduled-workflow test checked 98 unique URLs: 80 were reachable, 11 were blocked or rate-limited, 6 returned network errors, and 1 returned a server error. No 404 or 410 response was observed in that snapshot. The 18 non-reachable/uncertain results are candidates for manual review only; repeat checks and normal-browser inspection are required before changing any listing.
+
+## Second snapshot (99 resources)
+
+The next run checked 99 unique URLs: 82 reachable, 11 blocked or rate-limited, 5 network errors and 1 server error. No 404 or 410 response was observed. The 17 non-reachable/uncertain results remain candidates for human review only. [Open the workflow run and report artifact](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50673893270).

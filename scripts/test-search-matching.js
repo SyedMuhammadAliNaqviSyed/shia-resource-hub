@@ -20,4 +20,30 @@ assert.ok(mixed.matched.includes('quran'));
 assert.ok(mixed.unmatched.includes('hadith'));
 assert.ok(mixed.unmatched.includes('beginner'));
 
-process.stdout.write('Search matching tests passed: OR matching and unmatched-term detection.\\n');
+
+const datasetPaths = [
+  'data/resources.json',
+  'data/additional-resources.json',
+  'data/research-resources.json',
+  'data/urdu-south-asia-resources.json',
+  'data/expansion-batch-01.json',
+  'data/expansion-batch-02.json',
+  'data/expansion-batch-03.json',
+  'data/expansion-batch-04-iran.json'
+];
+const resources = datasetPaths.flatMap(path => JSON.parse(fs.readFileSync(path, 'utf8')));
+const byId = id => resources.find(resource => resource.id === id);
+const focusedCases = [
+  { id: 'shiamultimedia-nahjul-balagha-urdu', query: 'Nahj al-Balagha Urdu audio' },
+  { id: 'ziaraat', query: 'nohay majalis' },
+  { id: 'al-islam-imam-ali-collection', query: 'Imam Ali Ghadir Wilayah' }
+];
+for (const test of focusedCases) {
+  const resource = byId(test.id);
+  assert.ok(resource, 'expected resource record: ' + test.id);
+  const queryTokens = matching.expandedQueryTokens(test.query, {});
+  const result = matching.matchDetails(resource, queryTokens);
+  assert.deepEqual(Array.from(result.unmatched), [], test.query + ' should match every query term');
+}
+
+process.stdout.write('Search matching tests passed: OR matching, unmatched-term detection and Urdu/topic discovery cases.\\n');

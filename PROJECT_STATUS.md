@@ -12,7 +12,7 @@ The latest build includes fully curated Collections, explicit primary-language l
 
 ## Current product scope
 
-- 98 unique external resource listings.
+- 99 unique external resource listings, including a dedicated Nahj al-Balagha Urdu/English audio resource.
 - Searchable directory with category, language, age, format and access filters.
 - English, Urdu, Arabic-script normalization and common Roman Urdu search support.
 - Static resource detail pages for search-engine and social crawler readability.

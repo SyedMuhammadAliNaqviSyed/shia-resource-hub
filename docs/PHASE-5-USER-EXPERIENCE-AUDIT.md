@@ -72,7 +72,7 @@ Four topic-focused Al-Islam.org entries were added:
 
 The provider pages describe these as topic collections with books, articles, media and related material. These entries improve discovery but do not amount to independent authentication of every item on the provider site.
 
-The directory now contains **98 unique resource records**.
+The directory contained **98 unique resource records** at the time of this audit snapshot; it has since grown to **99**, with a dedicated Nahj al-Balagha Urdu/English audio resource added to the Urdu & South Asia collection.
 
 ## 4. Trust and attribution changes
 

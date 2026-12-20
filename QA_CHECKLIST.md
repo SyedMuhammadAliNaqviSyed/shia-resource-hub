@@ -16,7 +16,7 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Every Learning Path has a title, goal, estimated time, preparation guidance and expected outcome.
 - [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
 - [x] Python syntax validation for all build/validation scripts (AST parse; no bytecode files added to the site artifact).
-- [x] Static resource detail page generation for every resource.
+- [x] Static resource detail page generation for every resource (99 resource records).
 - [x] Resource directory shows a visible retry state if a required dataset fails; detail and Learning Path pages no longer silently render partial resource datasets.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
 - [x] Added a separate weekly external-link health workflow; it reports status snapshots without auto-removing or verifying resources.
@@ -27,7 +27,7 @@ These checks run in the GitHub Pages deployment workflow:
 
 ## Code/data checks completed
 
-- [x] 98 resource records; 98 unique IDs; no duplicates found.
+- [x] 99 resource records; 99 unique IDs; no duplicates found.
 - [x] No legacy `verified` or `official` boolean flags remain in resource records or quality overlays.
 - [x] General “Verified” filter and badge removed.
 - [x] “Official source” display requires both evidence URL and review date across homepage, search cards and resource details.
@@ -65,7 +65,7 @@ The earlier Phase A smoke-test record covered homepage navigation, Needs, Parent
 
 ## Metadata coverage findings
 
-- [x] Audited all 98 resource records: no author, publisher, edition, `updatedAt`, `reviewedAt`, `officialEvidenceUrl`, or `officialCheckedAt` fields are currently populated; 40 records have `addedAt`.
+- [x] Audited all 99 resource records: no author, publisher, edition, `updatedAt`, `reviewedAt`, `officialEvidenceUrl`, or `officialCheckedAt` fields are currently populated; 40 records have `addedAt`.
 - [ ] Add author, publisher, edition and evidence/review dates only when confirmed from the original provider or a reliable publication record. Do not infer or fabricate missing bibliographic metadata.
 
 ## Known limitations

@@ -95,6 +95,16 @@ else:
             if legacy in item:
                 errors.append(f"{where}: unsupported legacy field {legacy!r}")
 
+sitemap_path = ROOT / "sitemap.xml"
+if sitemap_path.exists():
+    sitemap_text = sitemap_path.read_text(encoding="utf-8")
+    for rid in seen:
+        expected = f"https://syedmuhammadalinaqvisyed.github.io/shia-resource-hub/resource/{rid}/"
+        if expected not in sitemap_text:
+            errors.append(f"sitemap.xml: missing resource URL for {rid!r}")
+else:
+    errors.append("sitemap.xml: file is missing")
+
 ranking = load_json(ROOT / "data" / "ranking.json")
 if isinstance(ranking, dict):
     for rid, value in (ranking.get("scores") or {}).items():

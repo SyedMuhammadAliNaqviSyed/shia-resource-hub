@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   };
   try{
     const paths=await fetch('data/learning-paths.json').then(r=>{if(!r.ok)throw new Error('paths unavailable');return r.json()});
-    const sets=await Promise.all(files.map(f=>fetch(f).then(r=>r.ok?r.json():[]).catch(()=>[])));
+    const sets=await Promise.all(files.map(async f=>{const response=await fetch(f);if(!response.ok)throw new Error(f+' returned '+response.status);const data=await response.json();if(!Array.isArray(data))throw new Error(f+' did not contain a resource list');return data;}));
     const map=new Map(sets.flat().filter(x=>x?.id).map(x=>[x.id,x]));
     const render=(filter='all')=>{
       const list=paths.filter(p=>filter==='all'||(p.audience||[]).includes(filter)||p.age_range===filter);

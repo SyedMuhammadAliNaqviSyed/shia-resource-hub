@@ -34,7 +34,7 @@ const datasetPaths = [
 const resources = datasetPaths.flatMap(path => JSON.parse(fs.readFileSync(path, 'utf8')));
 const byId = id => resources.find(resource => resource.id === id);
 const focusedCases = [
-  { id: 'shiamultimedia-nahjul-balagha-urdu', query: 'Nahj al-Balagha Urdu audio' },
+  { id: 'balagha-app', query: 'Nahj al-Balagha Urdu translations' },
   { id: 'ziaraat', query: 'nohay majalis' },
   { id: 'al-islam-imam-ali-collection', query: 'Imam Ali Ghadir Wilayah' }
 ];

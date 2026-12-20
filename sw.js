@@ -1,5 +1,5 @@
-/* Shia Resource Hub — light offline shell */
-const CACHE = 'srh-shell-v1';
+/* Shia Resource Hub — offline shell with fresh-page navigation */
+const CACHE = 'srh-shell-v2';
 const SHELL = [
   './',
   './index.html',
@@ -26,43 +26,57 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((key) => key.startsWith('srh-shell-') && key !== CACHE).map((key) => caches.delete(key)))
     ).then(() => self.clients.claim())
   );
 });
 
-self.addEventListener('fetch', (event) => {
-  const req = event.request;
-  if (req.method !== 'GET') return;
+async function cacheResponse(request, response) {
+  if (response && response.ok) {
+    const copy = response.clone();
+    const cache = await caches.open(CACHE);
+    await cache.put(request, copy);
+  }
+  return response;
+}
 
-  const url = new URL(req.url);
+self.addEventListener('fetch', (event) => {
+  const request = event.request;
+  if (request.method !== 'GET') return;
+
+  const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // JSON / data: network first, cache fallback
+  // Data should be fresh whenever online, with the last successful copy available offline.
   if (url.pathname.includes('/data/') || url.pathname.endsWith('.json')) {
     event.respondWith(
-      fetch(req)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy));
-          return res;
-        })
-        .catch(() => caches.match(req))
+      fetch(request)
+        .then((response) => cacheResponse(request, response))
+        .catch(() => caches.match(request))
     );
     return;
   }
 
-  // App shell: cache first, then network
+  // HTML navigations are network-first so deployments become visible promptly.
+  if (request.mode === 'navigate' || request.headers.get('accept')?.includes('text/html')) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => cacheResponse(request, response))
+        .catch(async () => (await caches.match(request)) || caches.match('./index.html'))
+    );
+    return;
+  }
+
+  // Static assets are cache-first for faster repeat visits and offline use.
   event.respondWith(
-    caches.match(req).then((cached) => {
+    caches.match(request).then((cached) => {
       if (cached) return cached;
-      return fetch(req).then((res) => {
-        if (res.ok && (url.pathname.endsWith('.html') || url.pathname.endsWith('.css') || url.pathname.endsWith('.js') || url.pathname.endsWith('.svg'))) {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy));
+      return fetch(request).then((response) => {
+        if (/\.(?:css|js|svg|png|webp|jpg|jpeg|woff2?)$/i.test(url.pathname)) {
+          return cacheResponse(request, response);
         }
-        return res;
-      }).catch(() => caches.match('./index.html'));
+        return response;
+      });
     })
   );
 });

@@ -1,21 +1,21 @@
 # Shia Resource Hub — Current QA Checklist
 
-**Last updated:** 19 December 2026  
+**Last updated:** 20 December 2026  
 **Scope:** Static GitHub Pages website, resource directory, search, learning paths and curation labels.
 
 ## Automated checks
 
 These checks run in the GitHub Pages deployment workflow:
 
-- [x] JavaScript syntax validation for all files in `js/*.js`.
+- [x] JavaScript syntax validation for all files in `js/*.js` and the service worker.
 - [x] Resource JSON validation: unique IDs, names, HTTP(S) URLs, metadata shapes and unsupported legacy trust flags.
 - [x] Quality overlays and ranking IDs resolve to known resources.
 - [x] All Learning Path required and optional resource IDs resolve.
 - [x] Every Learning Path has a title, goal, estimated time, preparation guidance and expected outcome.
 - [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
-- [x] Static resource detail page generation for every resource.
+- [x] Python syntax compilation for all build/validation scripts.\n- [x] Static resource detail page generation for every resource.\n- [x] Local HTML audit across source and generated pages: local links/assets, URL fragments and duplicate IDs.
 - [x] Sitemap and social preview generation.
-- [x] GitHub Pages artifact upload and deployment.
+- [x] GitHub Pages artifact upload and deployment.\n- [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.
 
 ## Code/data checks completed
 

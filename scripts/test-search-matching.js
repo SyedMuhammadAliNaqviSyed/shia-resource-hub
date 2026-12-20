@@ -50,7 +50,7 @@ for (const test of focusedCases) {
 const moreFocusedCases = [
   { id: 'azadariverse-devotional-archive', query: 'Urdu noha lyrics' },
   { id: 'shiaviews-urdu-majalis-lectures', query: 'Urdu majalis lectures' },
-  { id: 'shiamultimedia-written-nohay', query: 'written nohay Urdu' }
+  { id: 'shia-maktab', query: 'Urdu Arabic library books' }
 ];
 for (const test of moreFocusedCases) {
   const resource = byId(test.id);

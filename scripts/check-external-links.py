@@ -50,8 +50,29 @@ def classify_response(url: str, status: int | None, final_url: str) -> str:
     final_host = (urlsplit(final_url).hostname or "").lower().removeprefix("www.")
     if source_host and final_host and source_host != final_host:
         return "redirected_external"
-    classification = classify_response(url, status, final_url)
+    if status is None:
+        return "network_error"
+    if 200 <= status < 400:
+        return "reachable"
+    if status in (401, 403, 407, 429):
+        return "blocked_or_rate_limited"
+    if status in (404, 410):
+        return "not_found"
+    if 500 <= status < 600:
+        return "server_error"
+    if 400 <= status < 500:
+        return "client_error_review"
+    return "uncertain"
 
+
+def check_url(url: str) -> dict[str, str | int]:
+    status, final_url, detail = request_url(url, "HEAD")
+    method = "HEAD"
+    if status in (405, 501):
+        status, final_url, detail = request_url(url, "GET")
+        method = "GET (range fallback)"
+
+    classification = classify_response(url, status, final_url)
     return {
         "url": url,
         "final_url": final_url,

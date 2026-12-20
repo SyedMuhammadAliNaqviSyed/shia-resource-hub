@@ -1,6 +1,6 @@
 # Shia Resource Hub — Current QA Checklist
 
-**Last updated:** 20 December 2026  
+**Last updated:** 21 December 2026  
 **Scope:** Static GitHub Pages website, resource directory, search, learning paths and curation labels.
 
 ## Automated checks
@@ -23,7 +23,8 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Added a separate weekly external-link health workflow; it reports status snapshots without auto-removing or verifying resources.
 - [x] First link-health snapshot (run #1): 98 unique URLs checked — 80 reachable, 11 blocked/rate-limited, 6 network errors and 1 server error; no 404/410 response was observed.
 - [x] Second link-health snapshot (run #2): 99 unique URLs checked — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; no 404/410 response was observed.
-- [x] Latest link-health snapshot (run #8): 100 unique URLs checked — 84 reachable, 11 blocked/rate-limited, 4 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50676849128).
+- [x] Link-health snapshot (run #8): 100 unique URLs checked — 84 reachable, 11 blocked/rate-limited, 4 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50676849128).
+- [x] Latest link-health snapshot (run #9): 102 unique URLs checked — 86 reachable, 11 blocked/rate-limited, 4 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50677011291).
 - [x] Latest redirect-aware snapshot (run #7): 99 unique URLs checked (before Maktabat al-Wilayah was added) — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Latest report](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50674665839).
 - [x] Sitemap and social preview generation.
 - [x] GitHub Pages artifact upload and deployment (latest collection, language-metadata and data-loading update: see the latest successful Pages workflow run).
@@ -71,8 +72,8 @@ The earlier Phase A smoke-test record covered homepage navigation, Needs, Parent
 
 ## Metadata coverage findings
 
-- [x] Audited all 100 active resource records: three listings have source-attributed publishers (`Team Wilayat TV`, `Yellowknife Shia Center`, `Axis SoftMedia Inc.); two listings have provider update dates from their app-store/provider pages; author, edition, review dates and official-evidence fields remain unpopulated. 43 records have `addedAt`.
-- [ ] Add author, publisher, edition and evidence/review dates only when confirmed from the original provider or a reliable publication record. Do not infer or fabricate missing bibliographic metadata.
+- [x] Audited all 102 active resource records: three listings have source-attributed publishers (`Team Wilayat TV`, `Yellowknife Shia Center`, `Axis SoftMedia Inc.`); two listings have `providerUpdatedAt` dates from their app-store/provider pages; author, edition, Hub update/review dates and official-evidence fields remain unpopulated. 43 records have `addedAt`.
+- [ ] Continue adding author, publisher, edition and evidence/review dates only when confirmed from the original provider or a reliable publication record. Do not infer or fabricate missing bibliographic metadata.
 
 ## Known limitations
 

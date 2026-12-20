@@ -2,7 +2,7 @@
 
 ## Current status
 
-**Public discovery directory / Phase 5 improvements** — 20 December 2026
+**Public discovery directory / Phase 5 improvements** — 21 December 2026
 
 The latest build includes fully curated Collections, explicit primary-language labels where the record supports them, and clearer failure handling when required resource datasets cannot load. Deployment status is tracked in the latest GitHub Actions Pages run.
 

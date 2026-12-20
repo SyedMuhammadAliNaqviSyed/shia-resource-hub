@@ -122,11 +122,14 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
             f'<div class="related-grid">{cards}</div></section>'
         )
 
-    date_line = ""
+    date_lines = []
+    if resource.get("addedAt"):
+        date_lines.append(f'<p class="detail-updated">Added to directory: {esc(resource["addedAt"])}</p>')
     if resource.get("updatedAt"):
-        date_line = f'<p class="detail-updated">Resource record updated: {esc(resource["updatedAt"])}</p>'
-    elif resource.get("addedAt"):
-        date_line = f'<p class="detail-updated">Added to directory: {esc(resource["addedAt"])}</p>'
+        date_lines.append(f'<p class="detail-updated">Resource record updated: {esc(resource["updatedAt"])}</p>')
+    if resource.get("providerUpdatedAt"):
+        date_lines.append(f'<p class="detail-updated">Provider listing last updated: {esc(resource["providerUpdatedAt"])}</p>')
+    date_line = "".join(date_lines)
 
     visit = (
         f'<a class="button" href="{esc(external)}" target="_blank" rel="noopener noreferrer">Visit original resource →</a>'

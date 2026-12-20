@@ -56,6 +56,13 @@ for filename in DATA_FILES:
             values = record.get(required_array)
             if not isinstance(values, list) or not values:
                 errors.append(f"{where}: {required_array} must be a non-empty array")
+        for date_field in ("addedAt", "updatedAt", "providerUpdatedAt"):
+            date_value = record.get(date_field)
+            if date_value is not None and (
+                not isinstance(date_value, str)
+                or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date_value)
+            ):
+                errors.append(f"{where}: {date_field} must use YYYY-MM-DD format")
         primary_language = record.get("primaryLanguage")
         if primary_language is not None and (
             not isinstance(primary_language, str)

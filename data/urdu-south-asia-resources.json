@@ -303,7 +303,6 @@
     "free": true,
     "publisher": "Team Wilayat TV",
     "addedAt": "2026-12-21",
-    "updatedAt": "2026-11-18",
     "tags": [
       "Shia Library",
       "Hawza",
@@ -340,7 +339,8 @@
       "Shia Sunni comparative library",
       "Team Wilayat TV"
     ],
-    "curationNote": "The developer's Google Play description presents this as a combined Shia and Sunni library and describes the listed collection sizes and features. Book availability, translations, offline access and app features may change; consult the store listing and in-app details. Inclusion does not authenticate individual texts or editions."
+    "curationNote": "The developer's Google Play description presents this as a combined Shia and Sunni library and describes the listed collection sizes and features. Book availability, translations, offline access and app features may change; consult the store listing and in-app details. Inclusion does not authenticate individual texts or editions.",
+    "providerUpdatedAt": "2026-11-18"
   },
   {
     "id": "yellowknife-shia-quran-tafsir",
@@ -414,7 +414,6 @@
     "featured": false,
     "publisher": "Axis SoftMedia Inc.",
     "addedAt": "2026-12-21",
-    "updatedAt": "2026-07-23",
     "tags": [
       "Quran",
       "Urdu",
@@ -437,6 +436,7 @@
       "Axis SoftMedia",
       "Quran search"
     ],
-    "curationNote": "The developer advertises AI-generated introductions; treat these as generated study aids, not authoritative tafsir or a substitute for the cited translations. Confirm translator attribution and app features inside the current release."
+    "curationNote": "The developer advertises AI-generated introductions; treat these as generated study aids, not authoritative tafsir or a substitute for the cited translations. Confirm translator attribution and app features inside the current release.",
+    "providerUpdatedAt": "2026-07-23"
   }
 ]

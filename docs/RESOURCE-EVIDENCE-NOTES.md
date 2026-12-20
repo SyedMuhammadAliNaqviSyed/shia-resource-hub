@@ -9,7 +9,7 @@ This log records source pages used to support factual descriptions and selected 
 - **Directory record:** `maktabat-al-wilayah`
 - **Provider page:** https://play.google.com/store/apps/details?id=com.wilayah.library
 - **Evidence observed:** Google Play identifies Team Wilayat TV as the developer/presenter, lists English, Urdu, Arabic and Persian app languages, describes the Shia and Sunni library sections, Hawza study materials, audio lessons and Wilayat TV live stream, and shows an update date of 18 November 2026.
-- **Metadata added:** publisher, provider update date, available languages, factual description and search terms.
+- **Metadata added:** publisher, `providerUpdatedAt` date, available languages, factual description and search terms.
 - **Caution:** Collection sizes and app features are copied as provider claims and may change. No claim is made about the authenticity or edition quality of each indexed book.
 
 ## Yellowknife Shia Center — Quran & Urdu Tafsir

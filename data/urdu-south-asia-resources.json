@@ -269,7 +269,8 @@
       "Imamat",
       "Islamic laws"
     ],
-    "curationNote": "The provider organizes topical lectures and majalis. Review the individual lecturer, subject and references before relying on any religious or jurisprudential explanation."
+    "curationNote": "The provider's own homepage presents Urdu-script headings and Urdu/English topic labels across its Usool-e-Deen, Furoo-e-Deen and Majalis sections; many lecture and majlis entries are presented in Urdu. Individual lecturers and references should be checked on the provider pages.",
+    "primaryLanguage": "Urdu"
   },
   {
     "id": "maktabat-al-wilayah",
@@ -340,5 +341,102 @@
       "Team Wilayat TV"
     ],
     "curationNote": "The developer's Google Play description presents this as a combined Shia and Sunni library and describes the listed collection sizes and features. Book availability, translations, offline access and app features may change; consult the store listing and in-app details. Inclusion does not authenticate individual texts or editions."
+  },
+  {
+    "id": "yellowknife-shia-quran-tafsir",
+    "name": "Yellowknife Shia Center — Quran & Urdu Tafsir",
+    "type": "Library",
+    "categories": [
+      "Books",
+      "Quran",
+      "Learning",
+      "Research"
+    ],
+    "languages": [
+      "Urdu",
+      "Arabic"
+    ],
+    "primaryLanguage": "Urdu",
+    "audience": [
+      "General",
+      "Students",
+      "Researchers"
+    ],
+    "description": "A Quran resource page maintained by the Shia Ithna-Ashari (Jafari) community of Yellowknife. It provides an online Quran index and links to a complete Urdu translation of Balagh ul Quran and ten volumes of Tafsir al-Kauthar.",
+    "url": "https://yk-shia.com/quran/",
+    "featured": false,
+    "publisher": "Yellowknife Shia Center",
+    "addedAt": "2026-12-21",
+    "tags": [
+      "Quran",
+      "Urdu Translation",
+      "Tafsir",
+      "Tafseer",
+      "Balagh ul Quran",
+      "Tafsir al-Kauthar",
+      "Shia Center",
+      "Quran Studies"
+    ],
+    "searchTerms": [
+      "Urdu Quran",
+      "Quran Urdu translation",
+      "Urdu Tafsir",
+      "Urdu Tafseer",
+      "Balagh ul Quran",
+      "Tafsir al-Kauthar",
+      "Tafseer al Kauthar",
+      "Shia Quran tafsir",
+      "Quran commentary"
+    ],
+    "curationNote": "The provider page explicitly lists the complete Urdu translation and ten volumes of Tafsir al-Kauthar. Check individual volume pages or files for author, translator, edition and publication details; this listing does not independently authenticate the texts."
+  },
+  {
+    "id": "shia-quran-android-app",
+    "name": "Shia Quran — Urdu & English Quran App",
+    "type": "App",
+    "categories": [
+      "Apps",
+      "Quran",
+      "Learning"
+    ],
+    "languages": [
+      "Urdu",
+      "English",
+      "Arabic"
+    ],
+    "primaryLanguage": "Urdu",
+    "audience": [
+      "General",
+      "Students"
+    ],
+    "description": "An Android Quran app by Axis SoftMedia Inc. Its Google Play listing describes multiple translations, Arabic audio recitation, IndoPak script, advanced search and topic-wise indexing. The developer website lists six Urdu translations and English translation support, and also advertises AI-generated introductions.",
+    "url": "https://play.google.com/store/apps/details?id=com.axismedia.shiaquran",
+    "featured": false,
+    "publisher": "Axis SoftMedia Inc.",
+    "addedAt": "2026-12-21",
+    "updatedAt": "2026-07-23",
+    "tags": [
+      "Quran",
+      "Urdu",
+      "English",
+      "Arabic",
+      "Translations",
+      "IndoPak Script",
+      "Audio Recitation",
+      "Search",
+      "Tafsir",
+      "AI"
+    ],
+    "searchTerms": [
+      "Shia Quran App",
+      "Urdu Quran App",
+      "Quran with Urdu translation",
+      "Quran six Urdu translations",
+      "Arabic Quran audio",
+      "IndoPak Quran script",
+      "Axis SoftMedia",
+      "Quran search"
+    ],
+    "curationNote": "The developer advertises AI-generated introductions; treat these as generated study aids, not authoritative tafsir or a substitute for the cited translations. Confirm translator attribution and app features inside the current release."
   }
 ]

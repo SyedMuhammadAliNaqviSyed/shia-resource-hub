@@ -12,7 +12,7 @@ The latest build includes fully curated Collections, explicit primary-language l
 
 ## Current product scope
 
-- 100 active resource listings, including Urdu devotional-literature and majalis/lecture resources plus the Maktabat al-Wilayah Shia/Hawza library app.
+- 102 active resource listings, including Urdu devotional-literature, majalis/lecture and Quran/tafsir resources, plus the Maktabat al-Wilayah Shia/Hawza library app.
 - Three ShiaMultimedia records are temporarily withheld after the provider domain redirected to an unrelated host; see the resource link review log.
 - Three Thaqalayn URLs were updated to the provider's confirmed current official domain.
 - Searchable directory with category, language, age, format and access filters.
@@ -22,7 +22,7 @@ The latest build includes fully curated Collections, explicit primary-language l
 - Eight Learning Paths, each with preparation guidance, estimated time, steps and expected outcomes.
 - Shareable Learning Path and Collection links.
 - All seven Collections now use explicit resource IDs (no fragile free-text query fallback).
-- Primary language is distinguished from other available languages only where the data supports that distinction.
+- Primary language is distinguished from other available languages only where provider presentation or a clearly language-specific page supports that distinction; seven records currently carry this field.
 - Resource directory, resource detail and Learning Path loaders no longer silently treat failed required datasets as empty partial results.
 - Public curation and trust-label policy; no unsupported general “Verified” badge.
 - Resource suggestions are sent to GitHub Issues for review; submissions are not automatically published.

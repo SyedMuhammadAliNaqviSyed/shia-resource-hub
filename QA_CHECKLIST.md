@@ -15,22 +15,23 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Optional `primaryLanguage` metadata must match one of the resource's listed languages.
 - [x] Every Learning Path has a title, goal, estimated time, preparation guidance and expected outcome.
 - [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
-- [x] Search matching regression coverage for dedicated Nahj al-Balagha Urdu audio, nohay/majalis, Imam Ali/Ghadir/Wilayah and Maktabat al-Wilayah app queries.
+- [x] Search matching regression coverage for dedicated Nahj al-Balagha Urdu audio, nohay/majalis, Imam Ali/Ghadir/Wilayah, Maktabat al-Wilayah and Urdu Quran/Tafsir queries.
 - [x] Python syntax validation for all build/validation scripts (AST parse; no bytecode files added to the site artifact).
-- [x] Static resource detail page generation for every active resource (100 resource records).
+- [x] Static resource detail page generation for every active resource (102 resource records).
 - [x] Resource directory shows a visible retry state if a required dataset fails; detail and Learning Path pages no longer silently render partial resource datasets.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
 - [x] Added a separate weekly external-link health workflow; it reports status snapshots without auto-removing or verifying resources.
 - [x] First link-health snapshot (run #1): 98 unique URLs checked — 80 reachable, 11 blocked/rate-limited, 6 network errors and 1 server error; no 404/410 response was observed.
 - [x] Second link-health snapshot (run #2): 99 unique URLs checked — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; no 404/410 response was observed.
-- [x] Latest redirect-aware snapshot (run #7): 99 unique URLs checked (before this new app listing was added) — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Latest report](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50674665839).
+- [x] Latest link-health snapshot (run #8): 100 unique URLs checked — 84 reachable, 11 blocked/rate-limited, 4 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50676849128).
+- [x] Latest redirect-aware snapshot (run #7): 99 unique URLs checked (before Maktabat al-Wilayah was added) — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Latest report](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50674665839).
 - [x] Sitemap and social preview generation.
 - [x] GitHub Pages artifact upload and deployment (latest collection, language-metadata and data-loading update: see the latest successful Pages workflow run).
 - [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.
 
 ## Code/data checks completed
 
-- [x] 100 active resource records; 100 unique IDs; no duplicates found.
+- [x] 102 active resource records; 102 unique IDs; no duplicates found.
 - [x] Temporarily withheld three ShiaMultimedia listings after their domain redirected to an unrelated host; records are documented in `docs/RESOURCE-LINK-REVIEW-LOG.md`.
 - [x] Updated three Thaqalayn URLs to the provider's current official `.com` domain after confirming the migration.
 - [x] No legacy `verified` or `official` boolean flags remain in resource records or quality overlays.
@@ -43,7 +44,7 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Learning Path links use static `resource/{id}/` detail routes.
 - [x] Learning Paths and Collections have share controls with path/collection-specific links.
 - [x] All seven Collections use explicit resource IDs rather than fragile search/category fallbacks.
-- [x] Primary language is shown separately from the full list of available languages where the source record identifies a single primary language.
+- [x] Primary language is shown separately from the full list of available languages where the source record identifies a single primary language; seven records currently carry source-supported primary-language metadata.
 - [x] Imam Ali Holy Shrine listing now describes the official shrine website; Nahj al-Balagha translations include Imam Ali search terms.
 - [x] Resource search includes Unicode normalization and Roman Urdu aliases.
 - [x] Keyboard skip links added to pages missing them, including the 404 page.
@@ -70,7 +71,7 @@ The earlier Phase A smoke-test record covered homepage navigation, Needs, Parent
 
 ## Metadata coverage findings
 
-- [x] Audited all 100 active resource records: one listing has a source-attributed publisher (`Team Wilayat TV`) and one has a provider update date from its app-store listing; author, edition, review dates and official-evidence fields remain unpopulated. 41 records have `addedAt`.
+- [x] Audited all 100 active resource records: three listings have source-attributed publishers (`Team Wilayat TV`, `Yellowknife Shia Center`, `Axis SoftMedia Inc.); two listings have provider update dates from their app-store/provider pages; author, edition, review dates and official-evidence fields remain unpopulated. 43 records have `addedAt`.
 - [ ] Add author, publisher, edition and evidence/review dates only when confirmed from the original provider or a reliable publication record. Do not infer or fabricate missing bibliographic metadata.
 
 ## Known limitations

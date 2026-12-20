@@ -54,6 +54,18 @@ const appTokens = matching.expandedQueryTokens('Urdu Hawza Shia library', {});
 const appMatches = matching.matchDetails(appResource, appTokens);
 assert.deepEqual(Array.from(appMatches.unmatched), [], 'Maktabat al-Wilayah should support its focused discovery terms');
 
+const urduQuranCases = [
+  { id: 'yellowknife-shia-quran-tafsir', query: 'Urdu Quran Tafsir' },
+  { id: 'shia-quran-android-app', query: 'Shia Quran Urdu translations' }
+];
+for (const test of urduQuranCases) {
+  const resource = byId(test.id);
+  assert.ok(resource, 'expected resource record: ' + test.id);
+  const result = matching.matchDetails(resource, matching.expandedQueryTokens(test.query, {}));
+  assert.deepEqual(Array.from(result.unmatched), [], test.query + ' should match every query term');
+}
+assert.equal(byId('shiaviews-urdu-majalis-lectures').primaryLanguage, 'Urdu');
+
 const moreFocusedCases = [
   { id: 'azadariverse-devotional-archive', query: 'Urdu noha lyrics' },
   { id: 'shiaviews-urdu-majalis-lectures', query: 'Urdu majalis lectures' },

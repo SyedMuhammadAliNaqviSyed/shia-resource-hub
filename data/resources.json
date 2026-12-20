@@ -604,28 +604,40 @@
   },
   {
     "id": "imam-ali-library",
-    "name": "Imam Ali Library",
+    "name": "Imam Ali Holy Shrine",
     "type": "Website",
     "categories": [
-      "Books",
+      "History",
+      "Learning",
       "Research"
     ],
     "languages": [
+      "English",
       "Arabic",
+      "Urdu",
       "Persian"
     ],
     "audience": [
+      "General",
       "Students",
       "Researchers"
     ],
-    "description": "A digital library and research resource containing Islamic and Shia textual material.",
-    "url": "https://www.imamali.net",
+    "description": "Official website of the Imam Ali Holy Shrine in Najaf, with shrine news, visitor services, educational material and digital content about Imam Ali (a).",
+    "url": "https://en.imamali.net/",
     "featured": false,
     "tags": [
-      "Library",
-      "Books",
-      "Research"
-    ]
+      "Imam Ali",
+      "Najaf",
+      "Holy Shrine",
+      "Learning"
+    ],
+    "searchTerms": [
+      "Imam Ali",
+      "Imam Ali Holy Shrine",
+      "Najaf",
+      "Imam Amir al-Muminin"
+    ],
+    "curationNote": "This is the official website of the Imam Ali Holy Shrine, not a standalone digital library."
   },
   {
     "id": "shia-kids",

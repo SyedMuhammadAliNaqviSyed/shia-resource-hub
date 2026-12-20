@@ -49,7 +49,8 @@
       "Search",
       "Collection"
     ],
-    "addedAt": "2026-08-10"
+    "addedAt": "2026-08-10",
+    "primaryLanguage": "Urdu"
   },
   {
     "id": "shiamultimedia-urdu",
@@ -109,7 +110,8 @@
       "Articles"
     ],
     "free": true,
-    "addedAt": "2026-08-21"
+    "addedAt": "2026-08-21",
+    "primaryLanguage": "Urdu"
   },
   {
     "id": "shia-ziaraat-duas-app",

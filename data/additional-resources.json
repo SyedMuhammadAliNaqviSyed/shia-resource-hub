@@ -258,7 +258,17 @@
       "Books",
       "Duas",
       "Ziyarat",
-      "Urdu"
+      "Urdu",
+      "Noha",
+      "Majalis"
+    ],
+    "searchTerms": [
+      "Noha",
+      "Nohay",
+      "Majlis",
+      "Majalis",
+      "Ziyarat",
+      "Ziarat"
     ]
   },
   {
@@ -329,7 +339,13 @@
       "Amir al-Mu'minin",
       "Haider",
       "Haydar",
-      "Nahjul Balagha"
+      "Nahjul Balagha",
+      "Ghadir",
+      "Ghadir Khumm",
+      "Wilayah",
+      "Wilayat",
+      "Guardianship",
+      "Imamate"
     ],
     "curationNote": "Useful as a topic-specific starting point: it gathers multiple formats about Imam Ali in one place. Open individual items to check authorship, editions and references."
   },

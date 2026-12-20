@@ -82,7 +82,18 @@
       "India"
     ],
     "free": true,
-    "addedAt": "2026-08-21"
+    "addedAt": "2026-08-21",
+    "searchTerms": [
+      "Urdu audio",
+      "Urdu translation",
+      "Nahj al-Balagha",
+      "Nahjul Balagha",
+      "Khutbaat",
+      "Maktoob",
+      "Aqwal",
+      "Marsiya",
+      "Urdu lectures"
+    ]
   },
   {
     "id": "almuntazar-urdu",
@@ -197,5 +208,53 @@
     ],
     "free": true,
     "addedAt": "2026-08-21"
+  },
+  {
+    "id": "shiamultimedia-nahjul-balagha-urdu",
+    "name": "Nahj al-Balagha — Urdu Audio Translation (ShiaMultimedia)",
+    "type": "Audio",
+    "categories": [
+      "Audio",
+      "Books",
+      "Learning"
+    ],
+    "languages": [
+      "Urdu",
+      "English"
+    ],
+    "audience": [
+      "General",
+      "Students",
+      "Youth"
+    ],
+    "description": "A dedicated ShiaMultimedia page for Nahj al-Balagha, with Urdu and English audio translations of sermons, letters and sayings attributed to Imam Ali (a). The page also provides written section listings; check the provider page for available recordings.",
+    "url": "https://shiamultimedia.com/nahjulbalagah2.html",
+    "featured": false,
+    "tags": [
+      "Nahj al-Balagha",
+      "Imam Ali",
+      "Urdu Audio",
+      "English Audio",
+      "Sermons",
+      "Khutbaat",
+      "Letters",
+      "Maktoob",
+      "Sayings",
+      "Aqwal"
+    ],
+    "searchTerms": [
+      "Nahj al-Balagha",
+      "Nahjul Balagha",
+      "Nahjul Balagah",
+      "Imam Ali",
+      "Ali ibn Abi Talib",
+      "Amir al-Momineen",
+      "Urdu translation",
+      "Urdu audio",
+      "Khutbaat",
+      "Maktoob",
+      "Aqwal"
+    ],
+    "curationNote": "A focused provider page for Urdu and English audio translations of Nahj al-Balagha. This directory entry describes the provider's page and does not authenticate individual narrations or recordings."
   }
 ]

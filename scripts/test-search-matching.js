@@ -66,6 +66,11 @@ for (const test of urduQuranCases) {
 }
 assert.equal(byId('shiaviews-urdu-majalis-lectures').primaryLanguage, 'Urdu');
 
+const primaryUrdu = { name: 'Urdu resource', description: 'Urdu learning material', type: 'Website', categories: ['Learning'], languages: ['Urdu', 'English'], primaryLanguage: 'Urdu', tags: [], audience: [] };
+const UrduAvailable = { ...primaryUrdu, primaryLanguage: undefined };
+const UrduToken = matching.expandedQueryTokens('Urdu', {});
+assert.ok(matching.score(primaryUrdu, 'Urdu', {}) > matching.score(UrduAvailable, 'Urdu', {}), 'primary-language resources should rank above resources where Urdu is only an available language');
+
 const moreFocusedCases = [
   { id: 'azadariverse-devotional-archive', query: 'Urdu noha lyrics' },
   { id: 'shiaviews-urdu-majalis-lectures', query: 'Urdu majalis lectures' },

@@ -56,6 +56,12 @@ for filename in DATA_FILES:
             values = record.get(required_array)
             if not isinstance(values, list) or not values:
                 errors.append(f"{where}: {required_array} must be a non-empty array")
+        primary_language = record.get("primaryLanguage")
+        if primary_language is not None and (
+            not isinstance(primary_language, str)
+            or primary_language not in (record.get("languages") or [])
+        ):
+            errors.append(f"{where}: primaryLanguage must be one of the listed languages")
         url = str(record.get("url") or "").strip()
         if not re.match(r"^https?://[^\s]+$", url, re.I):
             errors.append(f"{where}: URL must be an absolute HTTP(S) URL")

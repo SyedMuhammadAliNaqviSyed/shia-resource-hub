@@ -25,7 +25,7 @@ The latest build includes fully curated Collections, explicit primary-language l
 - Primary language is distinguished from other available languages only where provider presentation or a clearly language-specific page supports that distinction; seven records currently carry this field.
 - Homepage, resource directory, resource detail, Collections and Learning Path loaders show visible retry states when required data fails; required resource datasets no longer silently degrade into empty partial results.
 - Public curation and trust-label policy; no unsupported general “Verified” badge.
-- Resource suggestions are sent to GitHub Issues for review; submissions are not automatically published.
+- Resource suggestions and per-resource problem reports open prefilled GitHub issue drafts for human review; neither flow automatically publishes, changes or removes listings.
 - Latest automated link-health snapshot checked 102 unique URLs: 85 reachable, 11 blocked/rate-limited, 4 network errors and 2 server errors; zero cross-domain redirects and no 404/410 responses. Non-success results remain review candidates, not automatic removal decisions.
 
 ## Trust and limitations

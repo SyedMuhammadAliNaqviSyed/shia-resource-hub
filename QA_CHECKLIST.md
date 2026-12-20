@@ -26,7 +26,7 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Link-health snapshot (run #8): 100 unique URLs checked — 84 reachable, 11 blocked/rate-limited, 4 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50676849128).
 - [x] Link-health snapshot (run #9): 102 unique URLs checked — 86 reachable, 11 blocked/rate-limited, 4 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50677011291).
 - [x] Latest link-health snapshot (run #10): 102 unique URLs checked — 85 reachable, 11 blocked/rate-limited, 4 network errors and 2 server errors; zero cross-domain redirects and no 404/410 responses. The 17 non-success results need human review; automated blocks, timeouts and 502s do not prove that a resource is gone. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50677158924).
-- [x] Latest redirect-aware snapshot (run #7): 99 unique URLs checked (before Maktabat al-Wilayah was added) — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Latest report](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50674665839).
+- [x] First redirect-aware snapshot (run #7): 99 unique URLs checked (before Maktabat al-Wilayah was added) — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Latest report](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50674665839).
 - [x] Sitemap and social preview generation.
 - [x] GitHub Pages artifact upload and deployment (latest collection, language-metadata and data-loading update: see the latest successful Pages workflow run).
 - [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.
@@ -66,6 +66,9 @@ The earlier Phase A smoke-test record covered homepage navigation, Needs, Parent
 - [ ] Open a static resource detail page from search, use Visit, then return and check that search/filter state is retained.
 - [ ] Share one Learning Path and one Collection; open each shared link in a fresh tab and confirm the correct card is focused.
 - [ ] Test the Suggest a Resource flow up to the GitHub issue draft; do not submit a test issue to the public repository.
+- [ ] On a resource detail page, open Report a problem and confirm the draft pre-fills the correct resource ID and URL; close without submitting.
+- [ ] Confirm homepage collection cards open the matching explicit-ID collection.
+- [ ] Optional technical check: block a required JSON request in browser developer tools, confirm the visible error/retry state, restore the request and retry.
 - [ ] Keyboard-only navigation: visible focus, logical order, usable buttons and links.
 - [ ] Screen-reader spot check for navigation, result updates, share status and form labels.
 - [ ] Check contrast in light and dark themes.

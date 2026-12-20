@@ -41,6 +41,8 @@ Participants should choose the description that feels relevant to their task; do
 8. Open a resource detail page, visit its original provider, and return to the directory.
 9. Share a Learning Path with someone.
 10. Share a Collection with someone.
+11. Open a resource detail page and choose **Report a problem**; confirm the GitHub draft contains the correct resource ID and original URL, then close it without submitting.
+12. From the homepage, open the Urdu & South Asia collection and confirm it shows the intended curated resources.
 
 Not every participant needs to complete every task. Assign tasks that match their intended use.
 
@@ -55,6 +57,7 @@ Not every participant needs to complete every task. Assign tasks that match thei
 | Trust clarity | Did labels and source information make sense? |
 | Navigation | Could they find the next step and return? |
 | Sharing | Could they share the exact path or collection? |
+| Reporting | Did the issue draft identify the correct resource and make the review process clear? |
 | Confidence | Ask: “How confident are you that this is the right resource?” |
 
 Do not convert a single participant's confidence into an authenticity claim.

@@ -86,6 +86,12 @@ Suggested metadata for a reviewed listing:
 
 These fields are examples of a future evidence record, not claims that existing resources have been checked. Do not invent dates or evidence URLs.
 
+### Language metadata
+
+- `languages` lists the languages known to be available in or supported by a resource; it does not necessarily identify the resource's main language.
+- `primaryLanguage` may be added only when the provider's own presentation or a clearly language-specific resource record supports that designation.
+- The interface displays primary language separately from available languages. Do not infer a primary language merely because a language appears first in the array or because a resource is popular in a particular region.
+
 ## 7. Corrections and suggestions
 
 Visitors can suggest a resource or report a problem through the website's Suggest a Resource page. A submission is not automatically accepted or marked official. Every suggestion remains subject to review.
@@ -97,3 +103,4 @@ Visitors can suggest a resource or report a problem through the website's Sugges
 - “Official source” is gated on an evidence URL and review date; no current listing receives that label by default.
 - “Listed as free” is explicitly described as a changeable directory access note.
 - Editorial ranking is described as discovery ordering, not religious or scholarly verification.
+- Available languages and primary language are distinct; primary language is shown only where supported by the record.

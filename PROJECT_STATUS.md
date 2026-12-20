@@ -2,9 +2,9 @@
 
 ## Current status
 
-**Public discovery directory / Phase 5 improvements deployed** — 19 December 2026
+**Public discovery directory / Phase 5 improvements** — 20 December 2026
 
-The current GitHub Pages build is deployed. GitHub Actions run [#364](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50525329986) passed JavaScript syntax checks, resource-data validation, natural-language search regression tests, static resource-page generation, artifact upload and deployment.
+The latest build includes fully curated Collections, explicit primary-language labels where the record supports them, and clearer failure handling when required resource datasets cannot load. Deployment status is tracked in the latest GitHub Actions Pages run.
 
 ## Product principle
 
@@ -19,6 +19,9 @@ The current GitHub Pages build is deployed. GitHub Actions run [#364](https://gi
 - Need-first discovery, Collections, Parent Support, Ulema Support, Youth and Kids Videos.
 - Eight Learning Paths, each with preparation guidance, estimated time, steps and expected outcomes.
 - Shareable Learning Path and Collection links.
+- All seven Collections now use explicit resource IDs (no fragile free-text query fallback).
+- Primary language is distinguished from other available languages only where the data supports that distinction.
+- Resource directory, resource detail and Learning Path loaders no longer silently treat failed required datasets as empty partial results.
 - Public curation and trust-label policy; no unsupported general “Verified” badge.
 - Resource suggestions are sent to GitHub Issues for review; submissions are not automatically published.
 
@@ -33,6 +36,7 @@ Shia Resource Hub is a discovery directory, not a religious authority or scholar
 3. Check outbound URLs and current access status across all listings.
 4. Recruit actual users from different personas and observe task completion.
 5. Improve Arabic-first and Urdu lecture/book coverage with evidence-backed entries.
+6. Add author, publisher, edition and review metadata only when reliable source evidence is available.
 6. Reassess search coverage from real user search logs and test sessions.
 
 ## Current release recommendation

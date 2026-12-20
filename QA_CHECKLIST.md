@@ -11,14 +11,16 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Resource JSON validation: unique IDs, names, HTTP(S) URLs, metadata shapes and unsupported legacy trust flags.
 - [x] Quality overlays and ranking IDs resolve to known resources.
 - [x] All Learning Path required and optional resource IDs resolve.
-- [x] Curated Collection resource IDs are validated against the resource directory.
+- [x] All seven Collections use explicit curated resource IDs; IDs are validated against the resource directory and duplicates are rejected.
+- [x] Optional `primaryLanguage` metadata must match one of the resource's listed languages.
 - [x] Every Learning Path has a title, goal, estimated time, preparation guidance and expected outcome.
 - [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
 - [x] Python syntax validation for all build/validation scripts (AST parse; no bytecode files added to the site artifact).
 - [x] Static resource detail page generation for every resource.
+- [x] Resource directory shows a visible retry state if a required dataset fails; detail and Learning Path pages no longer silently render partial resource datasets.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
 - [x] Sitemap and social preview generation.
-- [x] GitHub Pages artifact upload and deployment (latest trust-label/static-route update: workflow run #384 succeeded).
+- [x] GitHub Pages artifact upload and deployment (latest collection, language-metadata and data-loading update: see the latest successful Pages workflow run).
 - [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.
 
 ## Code/data checks completed
@@ -33,7 +35,8 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Access label is phrased “Listed as free” and includes a changeability note.
 - [x] Learning Path links use static `resource/{id}/` detail routes.
 - [x] Learning Paths and Collections have share controls with path/collection-specific links.
-- [x] Start Here uses four explicit resource IDs rather than a fragile multi-token search query.
+- [x] All seven Collections use explicit resource IDs rather than fragile search/category fallbacks.
+- [x] Primary language is shown separately from the full list of available languages where the source record identifies a single primary language.
 - [x] Imam Ali Holy Shrine listing now describes the official shrine website; Nahj al-Balagha translations include Imam Ali search terms.
 - [x] Resource search includes Unicode normalization and Roman Urdu aliases.
 - [x] Keyboard skip links added to pages missing them, including the 404 page.

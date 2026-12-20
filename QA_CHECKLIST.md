@@ -20,6 +20,7 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Resource directory shows a visible retry state if a required dataset fails; detail and Learning Path pages no longer silently render partial resource datasets.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
 - [x] Added a separate weekly external-link health workflow; it reports status snapshots without auto-removing or verifying resources.
+- [x] First link-health snapshot (run #1): 98 unique URLs checked — 80 reachable, 11 blocked/rate-limited, 6 network errors and 1 server error; no 404/410 response was observed. The 18 non-reachable/uncertain results need human review and are not proof of broken links.
 - [x] Sitemap and social preview generation.
 - [x] GitHub Pages artifact upload and deployment (latest collection, language-metadata and data-loading update: see the latest successful Pages workflow run).
 - [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.

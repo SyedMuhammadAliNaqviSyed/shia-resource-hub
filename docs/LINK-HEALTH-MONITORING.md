@@ -19,3 +19,7 @@ The repository runs a separate, read-only link-health workflow every Monday at 0
 ## Human review
 
 Treat 404 and 410 as candidates for manual checking, not automatic deletion. Retry uncertain results later and open the destination in a normal browser. 401, 403, 429, timeouts and 5xx responses are not sufficient evidence that a resource should be removed. Record any approved correction separately and preserve the original provider context.
+
+## First baseline run
+
+The first scheduled-workflow test checked 98 unique URLs: 80 were reachable, 11 were blocked or rate-limited, 6 returned network errors, and 1 returned a server error. No 404 or 410 response was observed in that snapshot. The 18 non-reachable/uncertain results are candidates for manual review only; repeat checks and normal-browser inspection are required before changing any listing.

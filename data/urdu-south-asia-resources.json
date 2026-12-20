@@ -256,5 +256,152 @@
       "Aqwal"
     ],
     "curationNote": "A focused provider page for Urdu and English audio translations of Nahj al-Balagha. This directory entry describes the provider's page and does not authenticate individual narrations or recordings."
+  },
+  {
+    "id": "azadariverse-devotional-archive",
+    "name": "AzadariVerse — Noha, Marsiya & Devotional Literature Archive",
+    "type": "Website",
+    "categories": [
+      "Duas",
+      "Learning",
+      "History"
+    ],
+    "languages": [
+      "Urdu",
+      "Roman Urdu",
+      "Arabic",
+      "Punjabi",
+      "English"
+    ],
+    "audience": [
+      "General",
+      "Families",
+      "Students"
+    ],
+    "description": "A searchable archive of Shia devotional literature, including Urdu and Roman Urdu noha lyrics, marsiya, salam, manqabat, dua and ziyarat. The site also describes support for Arabic, Punjabi and English material where available.",
+    "url": "https://azadariverse.com/",
+    "featured": false,
+    "tags": [
+      "Noha",
+      "Nohay",
+      "Nauha",
+      "Marsiya",
+      "Salam",
+      "Manqabat",
+      "Latmiya",
+      "Dua",
+      "Ziyarat",
+      "Urdu",
+      "Roman Urdu",
+      "Azadari",
+      "Karbala"
+    ],
+    "searchTerms": [
+      "Noha lyrics",
+      "Urdu noha",
+      "Roman Urdu noha",
+      "Nohay",
+      "Nauha",
+      "Marsiya",
+      "Salam",
+      "Manqabat",
+      "Latmiya",
+      "Azadari",
+      "Imam Hussain",
+      "Karbala"
+    ],
+    "curationNote": "A devotional-literature archive for reading and discovering Kalam. Check individual entries for reciter, poet, attribution and source details; this directory listing is not an authentication of every text."
+  },
+  {
+    "id": "shiaviews-urdu-majalis-lectures",
+    "name": "ShiaViews — Urdu Majalis & Islamic Lectures",
+    "type": "Website",
+    "categories": [
+      "Learning",
+      "Audio",
+      "Video",
+      "History"
+    ],
+    "languages": [
+      "Urdu",
+      "English"
+    ],
+    "audience": [
+      "General",
+      "Students",
+      "Youth"
+    ],
+    "description": "A bilingual Shia educational website organizing lectures on Usool-e-Deen, Furoo-e-Deen, Islamic laws, history, Imamat and Majalis. The site states that audio is available for its Furoo-e-Deen lecture collection.",
+    "url": "https://www.shiaviews.com/",
+    "featured": false,
+    "tags": [
+      "Urdu",
+      "Majalis",
+      "Majlis",
+      "Lectures",
+      "Usool-e-Deen",
+      "Furoo-e-Deen",
+      "Islamic Laws",
+      "Ahkaam",
+      "Imamat",
+      "Ghadeer",
+      "Ghadir",
+      "Audio"
+    ],
+    "searchTerms": [
+      "Urdu majalis",
+      "Majlis",
+      "Majalis",
+      "Shia lectures",
+      "Urdu lectures",
+      "Ghadeer",
+      "Ghadir",
+      "Hujjat ul Widah",
+      "Imamat",
+      "Islamic laws"
+    ],
+    "curationNote": "The provider organizes topical lectures and majalis. Review the individual lecturer, subject and references before relying on any religious or jurisprudential explanation."
+  },
+  {
+    "id": "shiamultimedia-written-nohay",
+    "name": "Written Nohay — ShiaMultimedia",
+    "type": "Website",
+    "categories": [
+      "Books",
+      "Learning"
+    ],
+    "languages": [
+      "Urdu"
+    ],
+    "audience": [
+      "General",
+      "Families",
+      "Students"
+    ],
+    "description": "A focused ShiaMultimedia page listing written nohay and related devotional poetry collections, with selected entries identifying poets and collection titles.",
+    "url": "https://shiamultimedia.com/writtennohay.html",
+    "featured": false,
+    "tags": [
+      "Noha",
+      "Nohay",
+      "Nauha",
+      "Written Noha",
+      "Urdu",
+      "Marsiya",
+      "Poetry",
+      "Karbala",
+      "Azadari"
+    ],
+    "searchTerms": [
+      "Urdu nohay",
+      "Written nohay",
+      "Noha lyrics",
+      "Nauha",
+      "Marsiya",
+      "Rehan Azmi",
+      "Akhtar Chinioti",
+      "Karbala"
+    ],
+    "curationNote": "This is a provider page listing written devotional works. Check each linked item for its own author credit, edition and access terms."
   }
 ]

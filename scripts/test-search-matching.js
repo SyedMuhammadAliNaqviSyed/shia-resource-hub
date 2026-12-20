@@ -46,4 +46,17 @@ for (const test of focusedCases) {
   assert.deepEqual(Array.from(result.unmatched), [], test.query + ' should match every query term');
 }
 
-process.stdout.write('Search matching tests passed: OR matching, unmatched-term detection and Urdu/topic discovery cases.\\n');
+
+const moreFocusedCases = [
+  { id: 'azadariverse-devotional-archive', query: 'Urdu noha lyrics' },
+  { id: 'shiaviews-urdu-majalis-lectures', query: 'Urdu majalis lectures' },
+  { id: 'shiamultimedia-written-nohay', query: 'written nohay Urdu' }
+];
+for (const test of moreFocusedCases) {
+  const resource = byId(test.id);
+  assert.ok(resource, 'expected resource record: ' + test.id);
+  const result = matching.matchDetails(resource, matching.expandedQueryTokens(test.query, {}));
+  assert.deepEqual(Array.from(result.unmatched), [], test.query + ' should match every query term');
+}
+
+process.stdout.write('Search matching tests passed: OR matching, unmatched-term detection and Urdu topic and devotional discovery cases.\\n');

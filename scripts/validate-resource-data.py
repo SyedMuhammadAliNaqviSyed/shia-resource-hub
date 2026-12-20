@@ -143,15 +143,14 @@ if isinstance(collections, list):
         else:
             collection_ids.add(cid)
         resource_ids = collection.get("resourceIds")
-        if resource_ids is not None:
-            if not isinstance(resource_ids, list) or not resource_ids:
-                errors.append(f"{where}: resourceIds must be a non-empty array")
-            else:
-                for rid in resource_ids:
-                    if rid not in seen:
-                        errors.append(f"{where}: unknown resource id {rid!r}")
-        elif not str(collection.get("search") or collection.get("category") or "").strip():
-            errors.append(f"{where}: needs resourceIds, search, or category")
+        if not isinstance(resource_ids, list) or not resource_ids:
+            errors.append(f"{where}: every collection must have a non-empty curated resourceIds array")
+        else:
+            if len(resource_ids) != len(set(resource_ids)):
+                errors.append(f"{where}: resourceIds contains duplicates")
+            for rid in resource_ids:
+                if rid not in seen:
+                    errors.append(f"{where}: unknown resource id {rid!r}")
 
 if errors:
     print("Resource data validation failed:")

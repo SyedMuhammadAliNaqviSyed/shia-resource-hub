@@ -22,10 +22,17 @@ class References(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.page = page
         self.ids: list[str] = []
+        self.has_header = False
+        self.has_main = False
+        self.has_skip_link = False
 
     def handle_starttag(self, tag: str, attrs):
         global checked
         values = dict(attrs)
+        self.has_header = self.has_header or tag == "header"
+        self.has_main = self.has_main or tag == "main"
+        if tag == "a" and "skip-link" in (values.get("class") or "").split():
+            self.has_skip_link = True
         if values.get("id"):
             self.ids.append(values["id"])
         candidates = []
@@ -71,6 +78,8 @@ for page in pages:
         for duplicate in sorted(k for k, count in counts.items() if count > 1):
             errors.append(f"{page.relative_to(ROOT)}: duplicate id {duplicate!r}")
         page_ids[page.resolve()] = set(parser.ids)
+        if parser.has_header and parser.has_main and not parser.has_skip_link:
+            errors.append(f"{page.relative_to(ROOT)}: page header/main should include a keyboard skip link")
     except (OSError, UnicodeError) as exc:
         errors.append(f"{page.relative_to(ROOT)}: cannot read HTML ({exc})")
 

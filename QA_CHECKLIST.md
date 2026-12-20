@@ -13,11 +13,11 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] All Learning Path required and optional resource IDs resolve.
 - [x] Every Learning Path has a title, goal, estimated time, preparation guidance and expected outcome.
 - [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
-- [x] Python syntax compilation for all build/validation scripts.
+- [x] Python syntax validation for all build/validation scripts (AST parse; no bytecode files added to the site artifact).
 - [x] Static resource detail page generation for every resource.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
 - [x] Sitemap and social preview generation.
-- [x] GitHub Pages artifact upload and deployment.
+- [x] GitHub Pages artifact upload and deployment (latest trust-label/static-route update: workflow run #384 succeeded).
 - [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.
 
 ## Code/data checks completed
@@ -25,7 +25,10 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] 98 resource records; 98 unique IDs; no duplicates found.
 - [x] No legacy `verified` or `official` boolean flags remain in resource records or quality overlays.
 - [x] General “Verified” filter and badge removed.
-- [x] “Official source” display requires both evidence URL and review date.
+- [x] “Official source” display requires both evidence URL and review date across homepage, search cards and resource details.
+- [x] Homepage no longer shows the unsupported “Verified” badge or uses the legacy verified flag for featured-resource selection.
+- [x] Homepage resource cards and daily picks use static `resource/{id}/` detail routes.
+- [x] Service worker cache version bumped to `srh-shell-v3` alongside the homepage script update.
 - [x] Access label is phrased “Listed as free” and includes a changeability note.
 - [x] Learning Path links use static `resource/{id}/` detail routes.
 - [x] Learning Paths and Collections have share controls with path/collection-specific links.

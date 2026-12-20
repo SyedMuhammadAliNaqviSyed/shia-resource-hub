@@ -25,3 +25,15 @@ Independent public reputation checks published recent warnings about `survey-mat
 - Do not restore these entries until the original provider's official domain or a trusted replacement URL is independently confirmed.
 
 This is a temporary availability/safety hold, not a judgment about the religious content that was previously hosted there.
+
+## 20 December 2026 — Thaqalayn official domain migration
+
+The latest link-health report identified three cross-domain redirects from `thaqalayn.net` to `thaqalayn.com`. Unlike the ShiaMultimedia case, the destination is the current official Thaqalayn site: its About page identifies Thaqalayn Foundation and was updated 18 December 2026. The official homepage lists the Quran, hadith and duas library and says Arabic texts and English/Urdu translations are available.
+
+Action:
+- Updated `thaqalayn` to `https://thaqalayn.com/`.
+- Updated `thaqalayn-search` to `https://thaqalayn.com/search`.
+- Updated `thaqalayn-quran` to `https://thaqalayn.com/quran`.
+- Updated the resource language metadata to include Urdu where the current platform says Urdu translations are available.
+
+This is treated as a confirmed provider domain migration, not a suspicious redirect. The provider's own About page and current homepage were used to confirm the destination.

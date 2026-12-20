@@ -109,7 +109,7 @@
   },
   {
     "id": "thaqalayn",
-    "name": "Thaqalayn.net",
+    "name": "Thaqalayn — The Comprehensive Shia Library",
     "type": "Website",
     "categories": [
       "Hadith",
@@ -119,22 +119,26 @@
     ],
     "languages": [
       "English",
-      "Arabic"
+      "Arabic",
+      "Urdu"
     ],
     "audience": [
       "General",
       "Students",
       "Researchers"
     ],
-    "description": "A comprehensive Shia library covering hadith, Quran, duas and rijal, with powerful search across its collections.",
-    "url": "https://thaqalayn.net",
+    "description": "The official Thaqalayn Foundation digital library for Shia hadith, Quran, duas and ziyarat, with Arabic texts and available English and Urdu translations.",
+    "url": "https://thaqalayn.com/",
     "featured": true,
     "tags": [
       "Hadith",
       "Quran",
       "Dua",
       "Search",
-      "Rijal"
+      "Rijal",
+      "Urdu",
+      "Ziyarat",
+      "Translations"
     ]
   },
   {
@@ -149,20 +153,23 @@
     ],
     "languages": [
       "English",
-      "Arabic"
+      "Arabic",
+      "Urdu"
     ],
     "audience": [
       "Students",
       "Researchers",
       "General"
     ],
-    "description": "Search hadith, Quran ayahs and supplications with source and book filters.",
-    "url": "https://thaqalayn.net/search",
+    "description": "Search the Thaqalayn library's hadith, Quran and supplication collections, with book and source discovery.",
+    "url": "https://thaqalayn.com/search",
     "featured": false,
     "tags": [
       "Search",
       "Hadith",
-      "Research"
+      "Research",
+      "Urdu",
+      "Translations"
     ]
   },
   {

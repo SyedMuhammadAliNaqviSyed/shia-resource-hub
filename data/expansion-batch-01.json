@@ -36,19 +36,23 @@
     ],
     "languages": [
       "English",
-      "Arabic"
+      "Arabic",
+      "Urdu"
     ],
     "audience": [
       "General",
       "Students",
       "Researchers"
     ],
-    "description": "Searchable Quran text and related study resources within the Thaqalayn library.",
-    "url": "https://thaqalayn.net/quran",
+    "description": "Search and read Quran text in the Thaqalayn library, with Shia tafsir, recitation and available English and Urdu translations.",
+    "url": "https://thaqalayn.com/quran",
     "tags": [
       "quran",
       "search",
-      "research"
+      "research",
+      "Urdu",
+      "Tafsir",
+      "Translations"
     ],
     "addedAt": "2026-08-10",
     "free": true

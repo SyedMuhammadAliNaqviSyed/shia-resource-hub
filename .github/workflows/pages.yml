@@ -32,7 +32,9 @@ jobs:
       - name: Validate resource data
         run: python scripts/validate-resource-data.py
       - name: Test natural-language search
-        run: node scripts/test-smart-query.js
+        run: |
+          node scripts/test-smart-query.js
+          node scripts/test-search-matching.js
       - name: Generate static resource pages
         run: |
           python -m pip install --disable-pip-version-check Pillow

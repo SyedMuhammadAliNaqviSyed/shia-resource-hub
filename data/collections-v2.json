@@ -28,7 +28,21 @@
       "Apps",
       "Books"
     ],
-    "search": "Urdu"
+    "resourceIds": [
+      "shiakids-sadiqain",
+      "shia-maktab",
+      "ziaraat",
+      "almuntazar-library",
+      "al-islam-husayn-karbala-urdu",
+      "hrec-islamic-learning-hub",
+      "shia-islamic-library-online",
+      "hidayat-library",
+      "shia-pk-duas",
+      "shiamultimedia-urdu",
+      "almuntazar-urdu",
+      "shia-muslim-app",
+      "sibtayn"
+    ]
   },
   {
     "id": "kids-families",
@@ -40,7 +54,27 @@
       "Families",
       "Education"
     ],
-    "search": "kids"
+    "resourceIds": [
+      "shia-kids",
+      "shia-kids-printables",
+      "shia-kids-activities",
+      "muharram-workbook",
+      "ziyarat-arbaeen-kids",
+      "hajj-umrah-kids",
+      "my-name-is-abbas",
+      "shia-kids-books",
+      "shia-kids-posters",
+      "islamic-kids-academy",
+      "hujja-kids",
+      "shiakids-muharram-printables",
+      "shiakids-sadiqain",
+      "shiakids-imam-mahdi",
+      "al-islam-kids",
+      "shiabooks-for-children",
+      "qfatima",
+      "qfatima-publications",
+      "house-of-taha"
+    ]
   },
   {
     "id": "research",
@@ -53,7 +87,38 @@
       "Hadith",
       "Books"
     ],
-    "search": "research"
+    "resourceIds": [
+      "al-islam",
+      "thaqalayn",
+      "thaqalayn-search",
+      "shia-online-library",
+      "wikishia",
+      "tanzil",
+      "313-library",
+      "hubeali",
+      "al-shia",
+      "rafed",
+      "shia-maktab",
+      "ziaraat",
+      "almuntazar-library",
+      "al-islam-imam-ali-collection",
+      "al-islam-husayn-karbala-collection",
+      "al-islam-ahlul-bayt-collection",
+      "shia-research-institute",
+      "hidayat-library",
+      "al-islam-hadith",
+      "thaqalayn-quran",
+      "marc-resource",
+      "shia-vault",
+      "balagha-app",
+      "alhassanain",
+      "shia-central",
+      "noorlib",
+      "hawzah-net",
+      "noor-hadith",
+      "eshia-lib",
+      "islamquest"
+    ]
   },
   {
     "id": "fiqh-practical",
@@ -65,7 +130,15 @@
       "Learning",
       "Practical"
     ],
-    "search": "fiqh"
+    "resourceIds": [
+      "sistani",
+      "sistani-laws",
+      "sistani-qa",
+      "rafed",
+      "sistani-books",
+      "najaf-org",
+      "eshia-lib"
+    ]
   },
   {
     "id": "duas-ziyarat",
@@ -77,7 +150,22 @@
       "Ziyarat",
       "Devotion"
     ],
-    "search": "duas ziyarat"
+    "resourceIds": [
+      "thaqalayn",
+      "thaqalayn-search",
+      "thaqalayn-app",
+      "shia-toolkit",
+      "divine-pearls",
+      "duas-org",
+      "imam-hussain",
+      "ziyarat-arbaeen-kids",
+      "shia-pk-duas",
+      "shia-ziaraat-duas-app",
+      "shia-muslim-app",
+      "al-islam-duas",
+      "shia-companion-app",
+      "imam-reza-net"
+    ]
   },
   {
     "id": "youth-english",
@@ -89,6 +177,15 @@
       "English",
       "Beliefs"
     ],
-    "search": "youth english"
+    "resourceIds": [
+      "qfatima",
+      "iqra-online",
+      "aim-islam",
+      "ahlulbayt-tv",
+      "balagha-app",
+      "qfatima-publications",
+      "thaqlain-org",
+      "shia-lectures"
+    ]
   }
 ]

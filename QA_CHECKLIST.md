@@ -11,6 +11,7 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Resource JSON validation: unique IDs, names, HTTP(S) URLs, metadata shapes and unsupported legacy trust flags.
 - [x] Quality overlays and ranking IDs resolve to known resources.
 - [x] All Learning Path required and optional resource IDs resolve.
+- [x] Curated Collection resource IDs are validated against the resource directory.
 - [x] Every Learning Path has a title, goal, estimated time, preparation guidance and expected outcome.
 - [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
 - [x] Python syntax validation for all build/validation scripts (AST parse; no bytecode files added to the site artifact).
@@ -32,6 +33,8 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Access label is phrased “Listed as free” and includes a changeability note.
 - [x] Learning Path links use static `resource/{id}/` detail routes.
 - [x] Learning Paths and Collections have share controls with path/collection-specific links.
+- [x] Start Here uses four explicit resource IDs rather than a fragile multi-token search query.
+- [x] Imam Ali Holy Shrine listing now describes the official shrine website; Nahj al-Balagha translations include Imam Ali search terms.
 - [x] Resource search includes Unicode normalization and Roman Urdu aliases.
 - [x] Keyboard skip links added to pages missing them, including the 404 page.
 - [x] Suggest a Resource form opens a GitHub issue draft for human review; it does not auto-publish listings.
@@ -54,6 +57,11 @@ The earlier Phase A smoke-test record covered homepage navigation, Needs, Parent
 - [ ] Check contrast in light and dark themes.
 - [ ] Test actual WhatsApp/social preview using the exact deployed URLs; do not infer success from metadata alone.
 - [ ] Check a representative sample of outbound resource links and later run a full link audit.
+
+## Metadata coverage findings
+
+- [x] Audited all 98 resource records: no author, publisher, edition, `updatedAt`, `reviewedAt`, `officialEvidenceUrl`, or `officialCheckedAt` fields are currently populated; 40 records have `addedAt`.
+- [ ] Add author, publisher, edition and evidence/review dates only when confirmed from the original provider or a reliable publication record. Do not infer or fabricate missing bibliographic metadata.
 
 ## Known limitations
 

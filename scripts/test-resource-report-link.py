@@ -27,6 +27,8 @@ body = query.get("body", [""])[0]
 assert "Resource ID: sample-resource" in body
 assert "Resource URL: https://example.org/resource" in body
 assert "Evidence or suggested correction:" in body
+assert body.splitlines()[0] == "Resource ID: sample-resource"
+assert body.splitlines()[1] == "Resource URL: https://example.org/resource"
 
 page = MODULE.make_page(resource, [resource])
 assert "Report a problem" in page

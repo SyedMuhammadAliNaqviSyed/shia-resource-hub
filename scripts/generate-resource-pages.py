@@ -31,10 +31,10 @@ def resource_report_url(resource: dict) -> str:
     resource_name = str(resource.get("name") or resource_id)
     resource_url = str(resource.get("url") or "")
     body = (
-        f"Resource ID: {resource_id}\\n"
-        f"Resource URL: {resource_url}\\n\\n"
-        "What needs review?\\n\\n"
-        "Evidence or suggested correction:\\n"
+        f"Resource ID: {resource_id}\n"
+        f"Resource URL: {resource_url}\n\n"
+        "What needs review?\n\n"
+        "Evidence or suggested correction:\n"
     )
     query = urlencode({
         "template": "resource-review.md",

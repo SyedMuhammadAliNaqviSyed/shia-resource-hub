@@ -117,6 +117,32 @@ if isinstance(paths, list):
                 if rid not in seen:
                     errors.append(f"learning path {path.get('id')!r}: unknown {field} resource {rid!r}")
 
+collections = load_json(ROOT / "data" / "collections-v2.json")
+if isinstance(collections, list):
+    collection_ids: set[str] = set()
+    for index, collection in enumerate(collections):
+        where = f"collections-v2.json[{index}]"
+        if not isinstance(collection, dict):
+            errors.append(f"{where}: expected an object")
+            continue
+        cid = str(collection.get("id") or "").strip()
+        if not cid:
+            errors.append(f"{where}: missing id")
+        elif cid in collection_ids:
+            errors.append(f"{where}: duplicate collection id {cid!r}")
+        else:
+            collection_ids.add(cid)
+        resource_ids = collection.get("resourceIds")
+        if resource_ids is not None:
+            if not isinstance(resource_ids, list) or not resource_ids:
+                errors.append(f"{where}: resourceIds must be a non-empty array")
+            else:
+                for rid in resource_ids:
+                    if rid not in seen:
+                        errors.append(f"{where}: unknown resource id {rid!r}")
+        elif not str(collection.get("search") or collection.get("category") or "").strip():
+            errors.append(f"{where}: needs resourceIds, search, or category")
+
 if errors:
     print("Resource data validation failed:")
     for error in errors:

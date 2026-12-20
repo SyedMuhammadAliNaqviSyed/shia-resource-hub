@@ -38,5 +38,5 @@ document.addEventListener('DOMContentLoaded',async()=>{
     if(location.hash.startsWith('#path-')){const target=decodeURIComponent(location.hash.slice(1));window.setTimeout(()=>{const card=document.getElementById(target);if(card){card.scrollIntoView({block:'start'});card.focus({preventScroll:true})}},0)}
     const t=document.getElementById('menuToggle'),n=document.getElementById('siteNav');
     if(t&&n)t.onclick=()=>{const open=n.classList.toggle('open');t.setAttribute('aria-expanded',String(open));t.setAttribute('aria-label',open?'Close menu':'Open menu')};
-  }catch(e){grid.innerHTML='<div class="empty">Learning paths could not be loaded. <a href="resources.html">Browse all resources →</a></div>'}
+  }catch(e){console.error('Learning paths failed to load:',e);grid.innerHTML='<div class="empty" role="alert"><h2>Learning paths could not be loaded.</h2><p>Check your connection and try again. Your place in the directory has not changed.</p><button type="button" id="retryLearningPaths">Try again</button> <a href="resources.html">Browse all resources →</a></div>';const retry=document.getElementById('retryLearningPaths');if(retry)retry.onclick=()=>location.reload()}
 });

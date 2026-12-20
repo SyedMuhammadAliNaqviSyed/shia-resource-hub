@@ -15,5 +15,5 @@ return '<article class="collection-card" id="collection-'+esc(c.id)+'" tabindex=
 }).join('');
 grid.querySelectorAll('[data-share-collection]').forEach(button=>{const collection=collections.find(c=>c.id===button.dataset.shareCollection);if(collection)button.onclick=()=>shareCollection(button,collection)});
 if(location.hash.startsWith('#collection-')){const target=decodeURIComponent(location.hash.slice(1));window.setTimeout(()=>{const card=document.getElementById(target);if(card){card.scrollIntoView({block:'start'});card.focus({preventScroll:true})}},0)}
-}catch(e){grid.innerHTML='<div class="empty">Collections could not be loaded right now. <a href="resources.html">Browse all resources →</a></div>'}
+}catch(e){console.error('Collections failed to load:',e);grid.innerHTML='<div class="empty" role="alert"><h2>Collections could not be loaded.</h2><p>Check your connection and try again. You can still browse the full directory.</p><button type="button" id="retryCollections">Try again</button> <a href="resources.html">Browse all resources →</a></div>';const retry=document.getElementById('retryCollections');if(retry)retry.onclick=()=>location.reload()}
 })</script></body></html>

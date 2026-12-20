@@ -18,7 +18,7 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Search matching regression coverage for dedicated Nahj al-Balagha Urdu audio, nohay/majalis, Imam Ali/Ghadir/Wilayah, Maktabat al-Wilayah and Urdu Quran/Tafsir queries.
 - [x] Python syntax validation for all build/validation scripts (AST parse; no bytecode files added to the site artifact).
 - [x] Static resource detail page generation for every active resource (102 resource records).
-- [x] Resource directory shows a visible retry state if a required dataset fails; detail and Learning Path pages no longer silently render partial resource datasets.
+- [x] Homepage, resource directory, resource detail, Collections and Learning Paths show visible error states with retry actions when required data fails; required resource datasets fail as a unit instead of silently rendering partial results.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
 - [x] Added a separate weekly external-link health workflow; it reports status snapshots without auto-removing or verifying resources.
 - [x] First link-health snapshot (run #1): 98 unique URLs checked — 80 reachable, 11 blocked/rate-limited, 6 network errors and 1 server error; no 404/410 response was observed.

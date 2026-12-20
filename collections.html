@@ -10,7 +10,7 @@ try{
 const r=await fetch('data/collections-v2.json');if(!r.ok)throw new Error('collections unavailable');
 const collections=await r.json();
 grid.innerHTML=collections.map(c=>{
-const q=c.search||c.category||c.title,searchUrl='resources.html?search='+encodeURIComponent(q);
+const q=c.search||c.category||c.title,searchUrl=Array.isArray(c.resourceIds)&&c.resourceIds.length?'resources.html?ids='+encodeURIComponent(c.resourceIds.join(',')):'resources.html?search='+encodeURIComponent(q);
 return '<article class="collection-card" id="collection-'+esc(c.id)+'" tabindex="-1"><a class="collection-main" href="'+esc(searchUrl)+'"><span aria-hidden="true">'+(icons[c.id]||'✦')+'</span><h2>'+esc(c.title)+'</h2><p>'+esc(c.description)+'</p><div class="tags">'+(c.tags||[]).slice(0,4).map(x=>'<small class="tag">'+esc(x)+'</small>').join('')+'</div><b>Explore →</b></a><div class="collection-actions"><button type="button" class="collection-share" data-share-collection="'+esc(c.id)+'">Share collection</button><p class="collection-share-status" data-share-status role="status" aria-live="polite"></p></div></article>';
 }).join('');
 grid.querySelectorAll('[data-share-collection]').forEach(button=>{const collection=collections.find(c=>c.id===button.dataset.shareCollection);if(collection)button.onclick=()=>shareCollection(button,collection)});

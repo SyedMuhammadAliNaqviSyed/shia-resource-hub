@@ -28,7 +28,7 @@ jobs:
       - name: Validate JavaScript syntax
         run: |
           for file in js/*.js sw.js; do node --check "$file"; done
-          python -m py_compile scripts/*.py
+          python -c "import ast, pathlib; [ast.parse(p.read_text(encoding='utf-8'), filename=str(p)) for p in pathlib.Path('scripts').glob('*.py')]"
       - name: Validate resource data
         run: python scripts/validate-resource-data.py
       - name: Test natural-language search

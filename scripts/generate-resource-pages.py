@@ -7,7 +7,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://syedmuhammadalinaqvisyed.github.io/shia-resource-hub"
@@ -25,6 +25,23 @@ DATA_FILES = [
 
 def esc(value: object) -> str:
     return html.escape(str(value or ""), quote=True)
+
+def resource_report_url(resource: dict) -> str:
+    resource_id = str(resource.get("id") or "")
+    resource_name = str(resource.get("name") or resource_id)
+    resource_url = str(resource.get("url") or "")
+    body = (
+        f"Resource ID: {resource_id}\\n"
+        f"Resource URL: {resource_url}\\n\\n"
+        "What needs review?\\n\\n"
+        "Evidence or suggested correction:\\n"
+    )
+    query = urlencode({
+        "template": "resource-review.md",
+        "title": f"Resource review: {resource_name}",
+        "body": body,
+    })
+    return f"https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/issues/new?{query}"
 
 
 def load_resources() -> list[dict]:
@@ -135,6 +152,10 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
         f'<a class="button" href="{esc(external)}" target="_blank" rel="noopener noreferrer">Visit original resource →</a>'
         if external else ""
     )
+    report_link = (
+        f'<a class="button secondary-button" href="{esc(resource_report_url(resource))}" '
+        'target="_blank" rel="noopener noreferrer">Report a problem</a>'
+    )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -181,7 +202,7 @@ def make_page(resource: dict, all_resources: list[dict]) -> str:
 <div class="detail-grid">{''.join(fields)}</div>
 {related_html}
 {date_line}
-<div class="detail-actions">{visit}
+<div class="detail-actions">{visit}{report_link}
 <button type="button" class="button secondary-button" id="shareBtn">Share</button>
 <button type="button" class="button secondary-button" id="copyLinkBtn">Copy link</button>
 <a class="button secondary-button" href="../../resources.html">Explore more</a>

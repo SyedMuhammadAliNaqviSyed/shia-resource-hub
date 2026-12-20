@@ -33,6 +33,8 @@ jobs:
         run: python scripts/validate-resource-data.py
       - name: Test external link-health classification
         run: python scripts/test-link-health.py
+      - name: Test resource report links
+        run: python scripts/test-resource-report-link.py
       - name: Test natural-language search
         run: |
           node scripts/test-smart-query.js

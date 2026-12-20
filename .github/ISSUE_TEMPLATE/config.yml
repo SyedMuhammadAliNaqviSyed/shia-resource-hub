@@ -3,3 +3,6 @@ contact_links:
   - name: Suggest a resource
     url: https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/issues/new?template=resource-submission.yml
     about: Submit a Shia app, website, book, course, library, audio/video or other useful resource.
+  - name: Report a problem with an existing resource
+    url: https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/issues/new?template=resource-review.md
+    about: Report a broken link, outdated details, incorrect language, access problem or safety concern.

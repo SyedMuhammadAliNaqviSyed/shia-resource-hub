@@ -51,6 +51,7 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Resource search includes Unicode normalization and Roman Urdu aliases.
 - [x] Keyboard skip links added to pages missing them, including the 404 page.
 - [x] Suggest a Resource form opens a GitHub issue draft for human review; it does not auto-publish listings.
+- [x] Every static and dynamic resource detail page includes a prefilled Report a problem link; submissions open a GitHub issue draft and require human review.
 
 ## Historic browser baseline — 12 August 2026
 

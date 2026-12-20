@@ -26,6 +26,7 @@ The latest build includes fully curated Collections, explicit primary-language l
 - Resource directory, resource detail and Learning Path loaders no longer silently treat failed required datasets as empty partial results.
 - Public curation and trust-label policy; no unsupported general “Verified” badge.
 - Resource suggestions are sent to GitHub Issues for review; submissions are not automatically published.
+- Latest automated link-health snapshot checked 102 unique URLs: 85 reachable, 11 blocked/rate-limited, 4 network errors and 2 server errors; zero cross-domain redirects and no 404/410 responses. Non-success results remain review candidates, not automatic removal decisions.
 
 ## Trust and limitations
 
@@ -38,8 +39,8 @@ Shia Resource Hub is a discovery directory, not a religious authority or scholar
 3. Check outbound URLs and current access status across all listings.
 4. Recruit actual users from different personas and observe task completion.
 5. Improve Arabic-first and Urdu lecture/book coverage with evidence-backed entries.
-6. Add author, publisher, edition and review metadata only when reliable source evidence is available.
-6. Reassess search coverage from real user search logs and test sessions.
+6. Continue adding author, publisher, edition and review metadata only when reliable source evidence is available.
+7. Reassess search coverage from real user search logs and test sessions.
 
 ## Current release recommendation
 

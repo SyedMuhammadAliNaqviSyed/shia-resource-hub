@@ -27,7 +27,7 @@ This log records source pages used to support factual descriptions and selected 
 - **Google Play listing:** https://play.google.com/store/apps/details?id=com.axismedia.shiaquran
 - **Developer website:** https://shiaquran.in/
 - **Evidence observed:** Google Play identifies Axis SoftMedia Inc. as developer and shows an update date of 23 July 2026. The listing describes multiple translations, Arabic audio recitation, IndoPak script and search. The developer website lists six Urdu translations and English support, and advertises AI-generated introductions.
-- **Metadata added:** publisher, provider update date, supported languages, Urdu primary language, app description and search terms.
+- **Metadata added:** publisher, `providerUpdatedAt`, supported languages, Urdu primary language, app description and search terms.
 - **Caution:** AI-generated introductions are explicitly identified as developer-advertised generated content, not as authoritative tafsir. Translation attributions and features should be checked inside the current app version.
 
 ## ShiaViews — Urdu Majalis & Islamic Lectures

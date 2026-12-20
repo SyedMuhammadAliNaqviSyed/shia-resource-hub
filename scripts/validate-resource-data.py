@@ -49,8 +49,13 @@ for filename in DATA_FILES:
             errors.append(f"{where}: duplicate id {rid!r}")
         else:
             seen.add(rid)
-        if not str(record.get("name") or "").strip():
-            errors.append(f"{where}: missing name")
+        for required_text in ("name", "description", "type"):
+            if not str(record.get(required_text) or "").strip():
+                errors.append(f"{where}: missing {required_text}")
+        for required_array in ("categories", "languages", "audience"):
+            values = record.get(required_array)
+            if not isinstance(values, list) or not values:
+                errors.append(f"{where}: {required_array} must be a non-empty array")
         url = str(record.get("url") or "").strip()
         if not re.match(r"^https?://[^\s]+$", url, re.I):
             errors.append(f"{where}: URL must be an absolute HTTP(S) URL")

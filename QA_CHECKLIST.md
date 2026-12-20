@@ -17,19 +17,22 @@ These checks run in the GitHub Pages deployment workflow:
 - [x] Eight regression tests for natural-language search parsing, including Roman Urdu age queries, Urdu/Arabic language signals, video/book intent and topic aliases.
 - [x] Search matching regression coverage for dedicated Nahj al-Balagha Urdu audio, nohay/majalis, and Imam Ali/Ghadir/Wilayah queries.
 - [x] Python syntax validation for all build/validation scripts (AST parse; no bytecode files added to the site artifact).
-- [x] Static resource detail page generation for every resource (99 resource records).
+- [x] Static resource detail page generation for every active resource (99 resource records).
 - [x] Resource directory shows a visible retry state if a required dataset fails; detail and Learning Path pages no longer silently render partial resource datasets.
 - [x] Local HTML audit across source and generated pages: local links/assets, URL fragments, duplicate IDs and keyboard skip links.
 - [x] Added a separate weekly external-link health workflow; it reports status snapshots without auto-removing or verifying resources.
 - [x] First link-health snapshot (run #1): 98 unique URLs checked — 80 reachable, 11 blocked/rate-limited, 6 network errors and 1 server error; no 404/410 response was observed.
-- [x] Second link-health snapshot (run #2): 99 unique URLs checked — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; no 404/410 response was observed. The 17 non-reachable/uncertain results need human review and are not proof of broken links. [Report workflow](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50673893270).
+- [x] Second link-health snapshot (run #2): 99 unique URLs checked — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; no 404/410 response was observed.
+- [x] Latest redirect-aware snapshot (run #7): 99 unique URLs checked — 82 reachable, 11 blocked/rate-limited, 5 network errors and 1 server error; zero cross-domain redirects and no 404/410 responses. [Latest report](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50674665839).
 - [x] Sitemap and social preview generation.
 - [x] GitHub Pages artifact upload and deployment (latest collection, language-metadata and data-loading update: see the latest successful Pages workflow run).
 - [x] Service worker updated to prefer network-fresh HTML navigations, retain offline fallback and refresh its cache version.
 
 ## Code/data checks completed
 
-- [x] 99 resource records; 99 unique IDs; no duplicates found.
+- [x] 99 active resource records; 99 unique IDs; no duplicates found.
+- [x] Temporarily withheld three ShiaMultimedia listings after their domain redirected to an unrelated host; records are documented in `docs/RESOURCE-LINK-REVIEW-LOG.md`.
+- [x] Updated three Thaqalayn URLs to the provider's current official `.com` domain after confirming the migration.
 - [x] No legacy `verified` or `official` boolean flags remain in resource records or quality overlays.
 - [x] General “Verified” filter and badge removed.
 - [x] “Official source” display requires both evidence URL and review date across homepage, search cards and resource details.
@@ -67,7 +70,7 @@ The earlier Phase A smoke-test record covered homepage navigation, Needs, Parent
 
 ## Metadata coverage findings
 
-- [x] Audited all 99 resource records: no author, publisher, edition, `updatedAt`, `reviewedAt`, `officialEvidenceUrl`, or `officialCheckedAt` fields are currently populated; 40 records have `addedAt`.
+- [x] Audited all 99 active resource records: no author, publisher, edition, `updatedAt`, `reviewedAt`, `officialEvidenceUrl`, or `officialCheckedAt` fields are currently populated; 40 records have `addedAt`.
 - [ ] Add author, publisher, edition and evidence/review dates only when confirmed from the original provider or a reliable publication record. Do not infer or fabricate missing bibliographic metadata.
 
 ## Known limitations

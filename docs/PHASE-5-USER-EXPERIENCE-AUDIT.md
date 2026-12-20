@@ -72,7 +72,7 @@ Four topic-focused Al-Islam.org entries were added:
 
 The provider pages describe these as topic collections with books, articles, media and related material. These entries improve discovery but do not amount to independent authentication of every item on the provider site.
 
-The directory contained **98 unique resource records** at the time of this audit snapshot; it has since grown to **99**, with a dedicated Nahj al-Balagha Urdu/English audio resource added to the Urdu & South Asia collection.
+The audit snapshot originally contained **98 unique resource records**. The directory later grew to 102 records, then three ShiaMultimedia entries were temporarily withheld after their domain redirected to an unrelated host. The current active directory contains **99 unique resource records**, including new AzadariVerse devotional-literature and ShiaViews majalis/lecture entries. Three Thaqalayn links were also updated to the provider's confirmed current official domain.
 
 ## 4. Trust and attribution changes
 
@@ -113,7 +113,7 @@ GitHub Actions run **#363** successfully deployed the latest Phase 5 updates. It
 
 1. Inspect the deployed pages in real Android/iOS and desktop browsers; the deployment action succeeded, but a separate visual browser session was not available for this audit.
 2. Run keyboard-only and screen-reader checks; measure color contrast.
-3. Check outbound URLs and access status for all 98 resources.
+3. Continue reviewing outbound URLs and access status for all 99 active resources; the scheduled redirect-aware checker now provides weekly snapshots.
 4. Add Arabic-first material and more high-quality Urdu lecture/book listings after checking original providers.
 5. Add source-specific evidence records before displaying any Official source label.
 6. Recruit actual human users using `docs/HUMAN-USER-TESTING-GUIDE.md` and observe task completion, not just ask for ratings.

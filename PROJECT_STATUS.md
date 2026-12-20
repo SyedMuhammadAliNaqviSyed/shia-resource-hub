@@ -12,7 +12,9 @@ The latest build includes fully curated Collections, explicit primary-language l
 
 ## Current product scope
 
-- 99 unique external resource listings, including a dedicated Nahj al-Balagha Urdu/English audio resource.
+- 99 active resource listings, including Urdu devotional-literature and majalis/lecture resources.
+- Three ShiaMultimedia records are temporarily withheld after the provider domain redirected to an unrelated host; see the resource link review log.
+- Three Thaqalayn URLs were updated to the provider's confirmed current official domain.
 - Searchable directory with category, language, age, format and access filters.
 - English, Urdu, Arabic-script normalization and common Roman Urdu search support.
 - Static resource detail pages for search-engine and social crawler readability.

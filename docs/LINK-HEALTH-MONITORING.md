@@ -27,3 +27,13 @@ The first scheduled-workflow test checked 98 unique URLs: 80 were reachable, 11 
 ## Second snapshot (99 resources)
 
 The next run checked 99 unique URLs: 82 reachable, 11 blocked or rate-limited, 5 network errors and 1 server error. No 404 or 410 response was observed. The 17 non-reachable/uncertain results remain candidates for human review only. [Open the workflow run and report artifact](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50673893270).
+
+## Third snapshot (102 URLs, before the ShiaMultimedia hold)
+
+The third successful run checked 102 unique URLs: 81 reachable, 13 blocked or rate-limited, 7 network errors and 1 server error. It included three ShiaMultimedia URLs that were subsequently withheld after their redirect chain led to an unrelated host. It also showed three Thaqalayn URLs redirecting from the old `.net` domain to the provider's current `.com` domain.
+
+## Redirect-aware follow-up (99 active URLs)
+
+After the ShiaMultimedia hold and the confirmed Thaqalayn domain update, the latest successful run checked 99 active URLs: 82 reachable, 11 blocked or rate-limited, 5 network errors and 1 server error. It reported zero cross-domain redirects and no 404/410 responses. [Open the latest run and artifact](https://github.com/SyedMuhammadAliNaqviSyed/shia-resource-hub/actions/runs/50674665839).
+
+The three ShiaMultimedia entries remain withheld pending confirmation of a legitimate provider-controlled domain. The Thaqalayn URLs were updated because the current destination was independently confirmed on the provider's own About and homepage pages.
